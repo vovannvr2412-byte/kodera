@@ -170,7 +170,7 @@ function shutdown() {
 
 if (require.main === module) {
   server.listen(PORT, HOST, () => {
-    console.log(`Kodvolt Digital is running on http://${HOST}:${PORT}`);
+    console.log(`ARELT is running on http://${HOST}:${PORT}`);
   });
 
   process.on('SIGTERM', shutdown);

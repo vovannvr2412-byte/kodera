@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 510" fill="none" stroke="#7993b0" stroke-width="1">
+  <defs><ellipse id="orbit" cx="380" cy="255" rx="340" ry="134"/></defs>
+  <use href="#orbit" transform="translate(-24 -12) rotate(-36 380 255)"/>
+  <use href="#orbit" transform="translate(-22 -11) rotate(-34 380 255)"/>
+  <use href="#orbit" transform="translate(-20 -10) rotate(-32 380 255)"/>
+  <use href="#orbit" transform="translate(-18 -9) rotate(-30 380 255)"/>
+  <use href="#orbit" transform="translate(-16 -8) rotate(-28 380 255)"/>
+  <use href="#orbit" transform="translate(-14 -7) rotate(-26 380 255)"/>
+  <use href="#orbit" transform="translate(-12 -6) rotate(-24 380 255)"/>
+  <use href="#orbit" transform="translate(-10 -5) rotate(-22 380 255)"/>
+  <use href="#orbit" transform="translate(-8 -4) rotate(-20 380 255)"/>
+  <use href="#orbit" transform="translate(-6 -3) rotate(-18 380 255)"/>
+  <use href="#orbit" transform="translate(-4 -2) rotate(-16 380 255)"/>
+  <use href="#orbit" transform="translate(-2 -1) rotate(-14 380 255)"/>
+  <use href="#orbit" transform="translate(0 0) rotate(-12 380 255)"/>
+  <use href="#orbit" transform="translate(2 1) rotate(-10 380 255)"/>
+  <use href="#orbit" transform="translate(4 2) rotate(-8 380 255)"/>
+  <use href="#orbit" transform="translate(6 3) rotate(-6 380 255)"/>
+  <use href="#orbit" transform="translate(8 4) rotate(-4 380 255)"/>
+  <use href="#orbit" transform="translate(10 5) rotate(-2 380 255)"/>
+  <use href="#orbit" transform="translate(12 6) rotate(0 380 255)"/>
+  <use href="#orbit" transform="translate(14 7) rotate(2 380 255)"/>
+  <use href="#orbit" transform="translate(16 8) rotate(4 380 255)"/>
+  <use href="#orbit" transform="translate(18 9) rotate(6 380 255)"/>
+  <use href="#orbit" transform="translate(20 10) rotate(8 380 255)"/>
+  <use href="#orbit" transform="translate(22 11) rotate(10 380 255)"/>
+  <use href="#orbit" transform="translate(24 12) rotate(12 380 255)"/>
+</svg>

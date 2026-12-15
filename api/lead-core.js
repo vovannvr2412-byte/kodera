@@ -1,4 +1,5 @@
-const SITE_TYPES = new Set(['Лендинг', 'Визитка', 'Магазин', 'Не знаю', 'Не указан']);
+const services = require('../scripts/services');
+const SITE_TYPES = new Set([...services.map(service => service.type), 'Не знаю', 'Не указан']);
 
 function clean(value, maxLength) {
   return String(value ?? '').trim().slice(0, maxLength);
@@ -35,7 +36,7 @@ async function processLead(rawBody, options = {}) {
   const send = options.fetch || globalThis.fetch;
   const apiKey = env.RESEND_API_KEY;
   const toEmail = env.LEAD_TO_EMAIL || 'volodimirnedosekin@yandex.ru';
-  const fromEmail = env.LEAD_FROM_EMAIL || 'Kodvolt Digital <onboarding@resend.dev>';
+  const fromEmail = env.LEAD_FROM_EMAIL || 'ARELT <onboarding@resend.dev>';
 
   if (!apiKey) return result(503, { error: 'Отправка временно не настроена' });
   if (typeof send !== 'function') return result(503, { error: 'Почтовый сервис недоступен' });
@@ -55,15 +56,15 @@ async function processLead(rawBody, options = {}) {
       body: JSON.stringify({
         from: fromEmail,
         to: [toEmail],
-        subject: `Новая заявка Kodvolt Digital — ${siteType}`,
+        subject: `Новая заявка ARELT — ${siteType}`,
         html: `
-          <h1>Новая заявка с сайта Kodvolt Digital</h1>
+          <h1>Новая заявка с сайта ARELT</h1>
           <p><strong>Имя:</strong> ${safeName}</p>
           <p><strong>Телефон:</strong> <a href="tel:${safePhone}">${safePhone}</a></p>
-          <p><strong>Тип сайта:</strong> ${safeSiteType}</p>
+          <p><strong>Услуга:</strong> ${safeSiteType}</p>
           <p><strong>Время:</strong> ${submittedAt} (МСК)</p>
         `,
-        text: `Новая заявка с сайта Kodvolt Digital\nИмя: ${name}\nТелефон: ${phone}\nТип сайта: ${siteType}\nВремя: ${submittedAt} (МСК)`
+        text: `Новая заявка с сайта ARELT\nИмя: ${name}\nТелефон: ${phone}\nУслуга: ${siteType}\nВремя: ${submittedAt} (МСК)`
       })
     });
 

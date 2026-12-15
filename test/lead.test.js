@@ -41,7 +41,7 @@ test('sends a valid lead through Resend and escapes HTML', async () => {
     env: {
       RESEND_API_KEY: 'test-key',
       LEAD_TO_EMAIL: 'owner@example.com',
-      LEAD_FROM_EMAIL: 'Kodvolt <site@example.com>'
+      LEAD_FROM_EMAIL: 'ARELT <site@example.com>'
     },
     fetch: async (url, options) => {
       request = { url, options };

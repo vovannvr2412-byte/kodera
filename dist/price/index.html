@@ -3,75 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Цены на услуги — Kodvolt Digital</title>
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css">
-  <style>
-    .price-page { width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 42px 0 100px; }
-    .price-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .price-back { color: var(--cyan); font-weight: 800; }
-    .price-brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-size: 18px; }
-    .price-brand img { width: 38px; height: 26px; }
-    .price-language { padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; color: var(--cyan); background: var(--surface); font-size: 12px; font-weight: 800; }
-    .price-intro { color: var(--muted); font-size: 17px; line-height: 1.6; }
-    .price-badges, .price-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
-    .price-badges span, .price-nav a { padding: 9px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 12px; font-weight: 700; }
-    .price-nav { position: sticky; top: 8px; z-index: 5; padding: 8px; border: 1px solid var(--line); border-radius: 14px; background: rgb(9 10 13 / .92); backdrop-filter: blur(14px); }
-    .price-nav a:first-child { color: var(--on-accent); background: var(--brand-gradient); }
-    .price-group { scroll-margin-top: 94px; margin-top: 48px; }
-    .price-group > h2 { margin-bottom: 18px; font-size: 28px; }
-    .price-item { margin-bottom: 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden; }
-    .price-item summary { min-height: 76px; padding: 15px 54px 15px 16px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; list-style: none; cursor: pointer; position: relative; }
-    .price-item summary::-webkit-details-marker { display: none; }
-    .price-item summary::after { content: "+"; position: absolute; right: 18px; color: var(--accent); font-size: 23px; }
-    .price-item[open] summary::after { content: "×"; }
-    .price-item summary strong { display: block; }
-    .price-item summary small { display: block; margin-top: 5px; color: var(--muted); }
-    .price-item summary b { margin-right: 24px; font-size: 20px; white-space: nowrap; }
-    .price-detail { padding: 0 16px 22px; color: #b5bac3; line-height: 1.65; }
-    .price-detail ul { margin: 0; padding-left: 20px; }
-    .price-cta { margin-top: 56px; padding: 30px; border: 1px solid oklch(66% .25 305 / .38); border-radius: 16px; background: linear-gradient(125deg, oklch(66% .25 305 / .14), oklch(79% .15 205 / .06)); }
-    @media (max-width: 580px) { .price-item summary { grid-template-columns: 1fr; } .price-item summary b { margin-right: 0; } .price-nav { overflow-x: auto; flex-wrap: nowrap; } .price-nav a { white-space: nowrap; } }
-  </style>
+  <title>Цены на услуги — ARELT</title>
+  <link rel="icon" href="../favicon.svg?v=arelt-2" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css?v=arelt-9">
+  <script defer src="../cursor.js?v=1"></script>
+  <meta name="theme-color" content="#f5f7fa">
 </head>
 <body>
   <main class="price-page">
-    <div class="price-top"><a class="price-back price-brand" href="../index.html"><img src="../logo-kodvolt.svg" alt=""> Kodvolt Digital</a><a class="price-language" href="../price-en/" lang="en">EN</a></div>
-    <p>Kodvolt Digital · сайты и цифровые системы по всей России</p>
+    <div class="price-top"><a class="brand" href="../index.html?lang=ru" aria-label="ARELT — На главную"><img src="../logo-arelt.svg?v=2" width="1217" height="440" alt="ARELT"></a><a class="price-language" href="../price-en/" lang="en">EN</a></div>
     <h1>Прайс-лист</h1>
     <p class="price-intro">Сайты, реклама, автоматизация и приложения для малого бизнеса. Нажмите на услугу, чтобы увидеть состав работ.</p>
     <div class="price-badges"><span>Сделка через Avito</span><span>Цена известна до старта</span><span>Гарантия 30 дней</span><span>Демо-версия бесплатно</span></div>
     <nav class="price-nav"><a href="#sites">Сайты</a><a href="#promo">Реклама</a><a href="#bots">Автоматизация</a><a href="#apps">Приложения</a><a href="#care">Поддержка</a></nav>
 
     <section class="price-group" id="sites"><h2>Сайты</h2>
-      <details class="price-item"><summary><span><strong>Сайт-визитка на одну страницу</strong><small>До 5 блоков: о вас, услуги, цены, контакты</small></span><b>5 000 ₽</b></summary><div class="price-detail"><ul><li>Структура и тексты</li><li>Адаптация под телефоны</li><li>Форма связи и базовое SEO</li></ul></div></details>
-      <details class="price-item"><summary><span><strong>Лендинг под ключ</strong><small>8-12 блоков, анимация, форма заявки, Метрика</small></span><b>от 12 000 ₽</b></summary><div class="price-detail">Цена уточняется после обсуждения задачи и согласуется до начала работ.</div></details>
-      <details class="price-item"><summary><span><strong>Многостраничный сайт</strong><small>Главная, услуги, цены, о компании, контакты</small></span><b>от 16 000 ₽</b></summary><div class="price-detail">Подходит компаниям с несколькими направлениями услуг.</div></details>
-      <details class="price-item"><summary><span><strong>Сайт с каталогом</strong><small>Товары, фото, цены и фильтры</small></span><b>от 20 000 ₽</b></summary><div class="price-detail">Количество позиций и способ наполнения согласуем перед стартом.</div></details>
-      <details class="price-item"><summary><span><strong>Интернет-магазин</strong><small>Корзина, онлайн-оплата, уведомления</small></span><b>от 40 000 ₽</b></summary><div class="price-detail">Итог зависит от платёжной системы, доставки и состава каталога.</div></details>
+      <a class="price-item" href="../services/business-card/">
+        <span><strong>Сайт-визитка</strong><small>До пяти блоков, форма связи и Метрика</small></span>
+        <b>7 500 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/landing/">
+        <span><strong>Лендинг</strong><small>Страница для рекламы одной услуги или продукта</small></span>
+        <b>от 12 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/company/">
+        <span><strong>Сайт компании</strong><small>Отдельные страницы для каждого направления</small></span>
+        <b>от 16 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/catalog/">
+        <span><strong>Сайт с каталогом</strong><small>Карточки товаров, цены и фильтры</small></span>
+        <b>от 20 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/store/">
+        <span><strong>Интернет-магазин</strong><small>Корзина, оплата онлайн и уведомления о заказах</small></span>
+        <b>от 40 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
     </section>
 
     <section class="price-group" id="promo"><h2>Реклама и продвижение</h2>
-      <details class="price-item"><summary><span><strong>Настройка Яндекс Директ</strong><small>Поиск и рекламная сеть для готового сайта</small></span><b>от 7 000 ₽</b></summary><div class="price-detail">Структура кампаний, объявления, цели и первичная оптимизация.</div></details>
-      <details class="price-item"><summary><span><strong>Яндекс Метрика с целями</strong><small>Для существующего сайта</small></span><b>от 2 000 ₽</b></summary><div class="price-detail">Настройка счётчика, целей и проверки событий.</div></details>
+      <a class="price-item" href="../services/direct/">
+        <span><strong>Яндекс Директ</strong><small>Реклама в поиске и рекламной сети Яндекса</small></span>
+        <b>от 7 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/metrica/">
+        <span><strong>Яндекс Метрика</strong><small>Счётчик и цели для действующего сайта</small></span>
+        <b>от 2 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
     </section>
 
     <section class="price-group" id="bots"><h2>Боты и автоматизация</h2>
-      <details class="price-item"><summary><span><strong>Уведомления о заявках</strong><small>Заявки с сайта сразу в телефон</small></span><b>от 2 500 ₽</b></summary><div class="price-detail">Подключение Telegram или другого согласованного канала.</div></details>
-      <details class="price-item"><summary><span><strong>Telegram-бот</strong><small>Меню, ответы, сбор заявок</small></span><b>от 9 000 ₽</b></summary><div class="price-detail">Сценарий, интерфейс и способ хранения данных определим вместе.</div></details>
+      <a class="price-item" href="../services/alerts/">
+        <span><strong>Уведомления о заявках</strong><small>Сообщения с сайта сразу в телефон</small></span>
+        <b>от 2 500 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/telegram/">
+        <span><strong>Telegram-бот</strong><small>Меню, ответы на вопросы и сбор заявок</small></span>
+        <b>от 9 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
     </section>
 
-    <section class="price-group" id="apps"><h2>Приложения</h2>
-      <details class="price-item"><summary><span><strong>Веб-приложение</strong><small>Учёт заявок, клиентов или финансов</small></span><b>от 45 000 ₽</b></summary><div class="price-detail">Стоимость зависит от ролей, интеграций и объёма данных.</div></details>
-      <details class="price-item"><summary><span><strong>Мобильное приложение</strong><small>Простая MVP-версия</small></span><b>от 90 000 ₽</b></summary><div class="price-detail">Точная платформа и функциональность согласуются отдельно.</div></details>
+    <section class="price-group" id="apps"><h2>Приложения и CRM</h2>
+      <a class="price-item" href="../services/web-app/">
+        <span><strong>Веб-приложение</strong><small>Учёт клиентов, заявок или финансов</small></span>
+        <b>от 45 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/mobile-app/">
+        <span><strong>Мобильное приложение</strong><small>Первая версия для проверки идеи</small></span>
+        <b>от 90 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/crm/">
+        <span><strong>CRM-система</strong><small>Клиенты, сделки и задачи менеджеров</small></span>
+        <b>от 100 000 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
     </section>
 
     <section class="price-group" id="care"><h2>Поддержка</h2>
-      <details class="price-item"><summary><span><strong>Техподдержка сайта</strong><small>Мелкие правки и контроль работы</small></span><b>от 2 500 ₽/мес</b></summary><div class="price-detail">Состав задач и время реакции фиксируются заранее.</div></details>
-      <details class="price-item"><summary><span><strong>Разовая правка</strong><small>Текст, цена, фото или блок</small></span><b>от 700 ₽</b></summary><div class="price-detail">Цена зависит от сложности существующего проекта.</div></details>
+      <a class="price-item" href="../services/support/">
+        <span><strong>Техподдержка сайта</strong><small>Небольшие правки и контроль работы сайта</small></span>
+        <b>от 2 500 ₽/мес</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a class="price-item" href="../services/edit/">
+        <span><strong>Разовая правка</strong><small>Обновление текста, цены, фото или блока</small></span>
+        <b>от 700 ₽</b><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
     </section>
 
-    <section class="price-cta"><h2>Обсудим ваш проект?</h2><p>Контакты и окончательные цены обновим после получения ваших данных.</p><a class="button button-primary" href="../index.html#order">Оставить заявку</a></section>
+    <section class="price-cta"><h2>Обсудим ваш проект?</h2><p>Расскажите о задаче, и я уточню стоимость и срок запуска.</p><a class="button button-primary" href="../index.html?lang=ru#order">Оставить заявку</a></section>
   </main>
 </body>
 </html>

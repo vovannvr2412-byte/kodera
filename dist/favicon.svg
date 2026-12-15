@@ -1,11 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kodvolt Digital">
-  <defs>
-    <linearGradient id="p" x1="7" y1="8" x2="29" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#D443FF"/><stop offset="1" stop-color="#7138FF"/></linearGradient>
-    <linearGradient id="c" x1="37" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse"><stop stop-color="#7655FF"/><stop offset="1" stop-color="#20DDF4"/></linearGradient>
-    <linearGradient id="b" x1="27" y1="7" x2="39" y2="58" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#20DDF4"/></linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#090A19"/>
-  <path d="M26 12 9 32l17 20" fill="none" stroke="url(#p)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="m40 12 15 17c1.6 1.8 1.6 4.2 0 6L40 52" fill="none" stroke="url(#c)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M36 6 24 35h9l-3 23 13-32h-9l2-20Z" fill="url(#b)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="440" viewBox="0 0 440 440" role="img">
+  <title>ARELT graphite icon</title>
+  <rect width="440" height="440" rx="99" fill="#191A1D"/>
+  <path fill="#C1C5CB" fill-rule="evenodd" d="M59 342.5 C96 280 145 199 189 138 C212 105 233 92 259.5 92 C285 92 302 105 312 133 L386 342.5 H286.5 L283 268.2 L133 338.6 C127.5 341.3 122 342.5 115 342.5 H59 Z M197.5 260.5 L251.5 171 L282.7 260.5 Z"/>
 </svg>

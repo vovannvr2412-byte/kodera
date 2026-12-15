@@ -1,4 +1,4 @@
-# Настройка Kodvolt Digital на Vercel
+# Настройка ARELT на Vercel
 
 ## Параметры проекта
 
@@ -8,6 +8,10 @@
 - Output Directory: оставить пустым
 
 Каталог `api` должен находиться в корне проекта: Vercel автоматически опубликует `api/lead.js` как функцию `/api/lead`.
+
+## Приём заявок
+
+Для прямой отправки в Vordo следуйте [инструкции по подключению формы](NETRUN_SETUP.md#подключение-заявок-к-vordo). В опубликованной версии нужен публичный HTTPS-адрес скрипта. Пока Vordo не подключён, используется резервная отправка через Resend.
 
 ## Отправка заявок через Resend
 
@@ -19,10 +23,10 @@
 | --- | --- |
 | `RESEND_API_KEY` | ключ Resend вида `re_...` |
 | `LEAD_TO_EMAIL` | `volodimirnedosekin@yandex.ru` |
-| `LEAD_FROM_EMAIL` | `Kodvolt Digital <onboarding@resend.dev>` |
+| `LEAD_FROM_EMAIL` | `ARELT <onboarding@resend.dev>` |
 
 4. Выполнить Redeploy последнего деплоя.
 
-Тестовый отправитель `onboarding@resend.dev` позволяет отправлять письма только на email владельца аккаунта Resend. Для отправки без этого ограничения нужно подтвердить собственный домен в Resend и заменить `LEAD_FROM_EMAIL`, например на `Kodvolt Digital <site@ваш-домен.ru>`.
+Тестовый отправитель `onboarding@resend.dev` позволяет отправлять письма только на email владельца аккаунта Resend. Для отправки без этого ограничения нужно подтвердить собственный домен в Resend и заменить `LEAD_FROM_EMAIL`, например на `ARELT <site@ваш-домен.ru>`.
 
 API-ключ нельзя добавлять в репозиторий, HTML или клиентский JavaScript.

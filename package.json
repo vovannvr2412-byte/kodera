@@ -1,11 +1,12 @@
 {
-  "name": "kodvolt-digital",
+  "name": "arelt",
   "version": "1.0.0",
   "private": true,
-  "description": "Kodvolt Digital portfolio website and lead form server",
+  "description": "ARELT portfolio website and lead form server",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "build:services": "node scripts/build-services.js",
     "check": "node --check server.js && node --check api/lead.js && node --check api/lead-core.js",
     "test": "node --test"
   },

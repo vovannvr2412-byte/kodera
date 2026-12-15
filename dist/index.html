@@ -1,246 +1,522 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru" data-type="service">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kodvolt Digital — turnkey websites and digital systems for business.">
-  <title>Kodvolt Digital — websites for business</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ARELT — сайты и сервисы для бизнеса</title>
+  <meta name="description" content="Веб-студия ARELT. Создаём сайты, интернет-магазины и CRM. Проекты, цены и условия разработки.">
+  <meta name="theme-color" content="#f5f7fa">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta property="og:title" content="ARELT — сайты и сервисы для бизнеса">
+  <meta property="og:description" content="Проекты студии, цены и условия разработки.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/branding/arelt.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg?v=arelt-2" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=arelt-10">
+  <script defer src="cursor.js?v=2"></script>
+  <script defer src="script.js?v=arelt-5"></script>
+  <script defer src="sculpture.js?v=3"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Перейти к содержанию</a>
-
-  <header class="site-header" id="top">
-    <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="Kodvolt Digital — на главную">
-        <img class="brand-logo" src="logo-kodvolt.svg" alt="">
-        <span class="brand-wordmark">Kodvolt <small>Digital</small></span>
-      </a>
-      <nav class="main-nav" aria-label="Разделы">
-        <a href="#works">Работы</a>
-        <a href="#packs">Что делаю</a>
-        <a href="#process">Как работаю</a>
-        <a href="#faq">Вопросы</a>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="gallery" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  </svg>
+  <header class="nav">
+    <div class="wrap bar">
+      <a class="skip-link" href="#main" data-en="Skip to content">К содержанию</a>
+      <a class="brand" href="#top"><img src="logo-arelt.svg?v=2" width="1217" height="440" alt="ARELT"></a>
+      <nav id="navigation" aria-label="Разделы" data-label="Sections">
+        <a href="#works" data-en="Projects">Проекты</a>
+        <a href="#packs" data-en="Services & pricing">Услуги и цены</a>
+        <a href="#process" data-en="Process">Как работаем</a>
+        <a href="#faq" data-en="FAQ">Вопросы</a>
+        <a class="menu-phone" href="#order" data-en="Start a project">Обсудить проект</a>
+        <a class="menu-phone" href="tel:+79010121020">+7 901 012-10-20</a>
       </nav>
-      <div class="header-actions">
-        <a class="phone-link" href="tel:+79010121020" data-phone>+7 901 012-10-20</a>
-        <a class="button button-primary button-small" href="#order">Заказать сайт</a>
-        <div class="language-switch" role="group" aria-label="Language">
-          <button type="button" data-language="en" aria-pressed="true">EN</button>
-          <button type="button" data-language="ru" aria-pressed="false">RU</button>
+      <div class="tools">
+        <div class="languages" role="group" aria-label="Язык" data-label="Language">
+          <button type="button" lang="ru" data-language="ru" aria-pressed="true">RU</button>
+          <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
         </div>
+        <a class="btn primary" href="#order"><span data-en="Start a project">Обсудить проект</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        <button class="menu" aria-label="Меню" data-label="Menu" aria-expanded="false" aria-controls="navigation"><i></i><i></i></button>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero section-grid-bg">
-      <div class="shell hero-grid">
-        <div class="hero-copy reveal">
-          <div class="person-chip">
-            <span class="person-avatar" aria-hidden="true"><img src="logo-kodvolt.svg" alt=""></span>
-            <span><strong>Kodvolt Digital · сайты и системы</strong><small>Ваш город · работаем по всей России</small></span>
+    <section class="hero" data-enter>
+      <svg class="contours" aria-hidden="true" focusable="false" viewBox="0 0 1440 640" preserveAspectRatio="none" fill="none">
+        <defs>
+          <linearGradient id="contour-ink" x1="0" x2="1" y1="0" y2="0">
+            <stop stop-color="#7489a3" stop-opacity="0"/>
+            <stop offset=".35" stop-color="#7489a3" stop-opacity=".12"/>
+            <stop offset=".67" stop-color="#647b99" stop-opacity=".38"/>
+            <stop offset="1" stop-color="#647b99" stop-opacity=".6"/>
+          </linearGradient>
+          <path id="contour" d="M-40 560 C380 660 656 590 804 372 S1068 240 1226 175 S1370 32 1490 -60" vector-effect="non-scaling-stroke"/>
+        </defs>
+        <g stroke="url(#contour-ink)" stroke-width=".85">
+          <use href="#contour"/>
+          <use href="#contour" y="12"/>
+          <use href="#contour" y="24"/>
+          <use href="#contour" y="36"/>
+          <use href="#contour" y="48"/>
+          <use href="#contour" y="60"/>
+          <use href="#contour" y="72"/>
+          <use href="#contour" y="84"/>
+          <use href="#contour" y="96"/>
+          <use href="#contour" y="108"/>
+        </g>
+      </svg>
+      <div class="wrap">
+        <div class="hero-text">
+          <h1><span data-en="Websites &amp; apps">Сайты и сервисы</span><br><span data-en="for business">для бизнеса</span></h1>
+          <p data-en="We build websites, online stores and CRM systems. You get a fixed quote up front and a 30-day warranty after launch.">Создаём сайты, интернет-магазины и CRM. До старта фиксируем цену, после запуска даём 30 дней гарантии.</p>
+          <div class="actions">
+            <a class="btn primary" href="#works"><span data-en="View projects">Смотреть проекты</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="btn secondary" data-page="price" href="price/" data-en="See pricing">Узнать цены</a>
           </div>
+        </div>
+        <div class="sculpture" aria-hidden="true">
+          <img src="assets/previews/arelt-540.webp" srcset="assets/previews/arelt-540.webp 540w, assets/previews/arelt-960.webp 960w" sizes="(max-width: 700px) min(130vw, 600px), min(68vw, 960px)" alt="" width="960" height="960" fetchpriority="high" draggable="false">
+          <canvas hidden></canvas>
+        </div>
+      </div>
+    </section>
 
-          <h1>Сайты, которые приводят <span>клиентов</span> в ваш бизнес</h1>
-          <p class="hero-lead">Лендинги, сайты-визитки и интернет-магазины под ключ: продающая структура, адаптив под телефоны, формы заявок и Яндекс Метрика.</p>
-
-          <div class="button-row">
-            <a class="button button-primary" href="#works">Смотреть работы <span aria-hidden="true">→</span></a>
-            <a class="button button-secondary" href="tel:+79010121020">Позвонить</a>
+    <section class="work section" id="works">
+      <div class="wrap">
+        <div class="section-head">
+          <h2><span data-en="Studio projects">Проекты студии</span> <sup>15</sup></h2>
+          <div class="display" role="group" aria-label="Вид портфолио" data-label="Portfolio layout">
+            <button type="button" aria-pressed="true" data-view="gallery" aria-label="Галерея" data-label="Gallery"><svg class="icon" aria-hidden="true"><use href="#gallery"/></svg><span data-en="Gallery">Галерея</span></button>
+            <button type="button" aria-pressed="false" data-view="list" aria-label="Список" data-label="List"><svg class="icon" aria-hidden="true"><use href="#list"/></svg><span data-en="List">Список</span></button>
           </div>
-
-          <div class="trust-row" aria-label="Преимущества">
-            <span><b>▣</b> Сделка через Avito</span>
-            <span><b>↗</b> Оплата по этапам</span>
-            <span><b>◇</b> Гарантия 30 дней</span>
-          </div>
-
-          <article class="promo-card">
+        </div>
+        <div class="projects">
+          <article class="project">
+            <a href="https://fazenda-glubokoe.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="Lakeside Fazenda">Фазенда у озера</h3>
+                <p data-en="Holiday rentals">Бронирование домов</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage lake">
+                <div class="phone"><img src="assets/previews/fazenda-400.webp" srcset="assets/previews/fazenda-400.webp 400w, assets/previews/fazenda-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://corianspb.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3>Stone Atelier</h3>
+                <p data-en="Stone surfaces">Каталог изделий из камня</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage stone">
+                <div class="phone"><img src="assets/previews/corianspb-400.webp" srcset="assets/previews/corianspb-400.webp 400w, assets/previews/corianspb-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://cdek-busines.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="CDEK for Business">CDEK для бизнеса</h3>
+                <p data-en="Business logistics">Логистика для компаний</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage mint">
+                <div class="phone"><img src="assets/previews/cdek-400.webp" srcset="assets/previews/cdek-400.webp 400w, assets/previews/cdek-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://chaiton.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="Chaiton">Чайтон</h3>
+                <p data-en="Tea filter manufacturer">Производство фильтр-пакетов</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage stone">
+                <div class="phone"><img src="assets/previews/chaiton-400.webp" srcset="assets/previews/chaiton-400.webp 400w, assets/previews/chaiton-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://rmznihard.com/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="RMZ Nihard-Service">РМЗ Нихард-Сервис</h3>
+                <p data-en="Industrial manufacturing">Промышленное производство</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage steel">
+                <div class="phone"><img src="assets/previews/rmz-nihard-400.webp" srcset="assets/previews/rmz-nihard-400.webp 400w, assets/previews/rmz-nihard-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://domashniy-market.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="Home Market">Домашний Маркет</h3>
+                <p data-en="Grocery delivery">Доставка продуктов</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage mint">
+                <div class="phone"><img src="assets/previews/domashniy-market-400.webp" srcset="assets/previews/domashniy-market-400.webp 400w, assets/previews/domashniy-market-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://pokleika-remont-pro78.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3>Pokleika Remont Pro</h3>
+                <p data-en="Renovation services">Ремонт и отделка</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage wall">
+                <div class="phone"><img src="assets/previews/pokleika-400.webp" srcset="assets/previews/pokleika-400.webp 400w, assets/previews/pokleika-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://lacre.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3>LAC’RE</h3>
+                <p data-en="Nail supply store">Магазин материалов для маникюра</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage sand">
+                <div class="phone"><img src="assets/previews/lacre-400.webp" srcset="assets/previews/lacre-400.webp 400w, assets/previews/lacre-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://sibir-rf.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="Sibir">Сибирь</h3>
+                <p data-en="Septic systems">Каталог инженерных систем</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage steel">
+                <div class="phone"><img src="assets/previews/sibir-rf-400.webp" srcset="assets/previews/sibir-rf-400.webp 400w, assets/previews/sibir-rf-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://renoxhome.com/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3>Renox Painting</h3>
+                <p data-en="Painting services in the US">Малярные работы в США</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage sand">
+                <div class="phone"><img src="assets/previews/renoxhome-400.webp" srcset="assets/previews/renoxhome-400.webp 400w, assets/previews/renoxhome-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="1000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://nalogi-help-24hours.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="Taxes 24/7">Налоги 24/7</h3>
+                <p data-en="Tax consulting">Налоговые консультации</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage steel">
+                <div class="phone"><img src="assets/previews/nalogi-help-24hours-400.webp" srcset="assets/previews/nalogi-help-24hours-400.webp 400w, assets/previews/nalogi-help-24hours-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://krepkiidom74.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="KrepkiyDom">КрепкийДом</h3>
+                <p data-en="Construction company">Строительная компания</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage stone">
+                <div class="phone"><img src="assets/previews/krepkiidom-400.webp" srcset="assets/previews/krepkiidom-400.webp 400w, assets/previews/krepkiidom-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://deliantrans.ru/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="Delian Trans">Делиан Транс</h3>
+                <p data-en="Freight transport">Грузоперевозки</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage steel">
+                <div class="phone"><img src="assets/previews/deliantrans-400.webp" srcset="assets/previews/deliantrans-400.webp 400w, assets/previews/deliantrans-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
+            <a href="https://ритуалоптсервис.рф/" target="_blank" rel="noopener">
+              <div class="meta">
+                <h3 data-en="Ritual Opt Service">Ритуал Опт Сервис</h3>
+                <p data-en="Wholesale catalog">Оптовый каталог</p>
+                <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+              </div>
+              <div class="stage mint">
+                <div class="phone"><img src="assets/previews/ritual-opt-service-400.webp" srcset="assets/previews/ritual-opt-service-400.webp 400w, assets/previews/ritual-opt-service-520.webp 520w" sizes="(max-width: 700px) 100vw, min(34vw, 520px)" width="720" height="1000" loading="lazy" decoding="async" alt=""></div>
+              </div>
+            </a>
+          </article>
+          <article class="project">
             <div>
-              <span class="promo-label">АКЦИЯ</span>
-              <p>Сайт-визитка под ключ</p>
-              <div class="promo-price">5 000 ₽ <s>10 000 ₽</s></div>
-              <small>Дизайн, адаптив под телефоны, форма заявок, Метрика</small>
+              <div class="meta">
+                <h3>OptiAi</h3>
+                <p data-en="Private CRM system">Внутренняя CRM, закрытый проект</p>
+              </div>
+              <div class="stage steel">
+                <div class="phone"><img src="assets/portfolio/screens/optiai.svg" width="720" height="3000" loading="lazy" decoding="async" alt=""></div>
+              </div>
             </div>
-            <span class="discount">-50%<small>СКИДКА</small></span>
-            <a class="promo-action" href="#order">Забрать по акции →</a>
           </article>
         </div>
-
-        <form class="lead-form hero-form reveal" id="hero-order" novalidate>
-          <span class="mono-label">ЗАЯВКА · 30 СЕКУНД</span>
-          <h2>Узнайте стоимость вашего сайта</h2>
-          <fieldset>
-            <legend>Какой сайт нужен</legend>
-            <div class="choice-grid">
-              <label><input type="radio" name="site-type" value="Лендинг"><span>Лендинг</span></label>
-              <label><input type="radio" name="site-type" value="Визитка" checked><span>Визитка -50%</span></label>
-              <label><input type="radio" name="site-type" value="Магазин"><span>Магазин</span></label>
-              <label><input type="radio" name="site-type" value="Не знаю"><span>Пока не знаю</span></label>
-            </div>
-          </fieldset>
-          <label class="field">Имя<input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required><small class="error">Введите имя</small></label>
-          <label class="field">Телефон<input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required><small class="error">Введите телефон</small></label>
-          <input class="form-trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <label class="consent"><input type="checkbox" name="consent" required><span>Даю <a href="consent.html" data-href-en="consent-en.html" data-href-ru="consent.html">согласие на обработку персональных данных</a> и ознакомлен с <a href="privacy.html" data-href-en="privacy-en.html" data-href-ru="privacy.html">политикой конфиденциальности</a></span></label>
-          <button class="button button-primary button-wide" type="submit">Узнать стоимость</button>
-          <p class="form-note">Бесплатная консультация, без обязательств.</p>
-          <div class="form-status" role="status" aria-live="polite"></div>
-        </form>
+        <button class="btn secondary expand" type="button" aria-expanded="false">
+          <span data-en="Show all 15 projects">Показать все 15 проектов</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
       </div>
     </section>
 
-    <div class="industry-strip" aria-label="Ниши бизнеса">
-      <div class="industry-track">
-        <div class="industry-group"><span>Кофейни</span><span>Кровля и фасады</span><span>Клининг</span><span>Эвакуаторы</span><span>Химчистка</span><span>Мебель на заказ</span><span>Бьюти-студии</span><span>Автосервисы</span></div>
-        <div class="industry-group" aria-hidden="true"><span>Кофейни</span><span>Кровля и фасады</span><span>Клининг</span><span>Эвакуаторы</span><span>Химчистка</span><span>Мебель на заказ</span><span>Бьюти-студии</span><span>Автосервисы</span></div>
-      </div>
-    </div>
-
-    <section class="section shell" id="reviews">
-      <div class="section-heading-row">
-        <div><span class="section-kicker">ОТЗЫВЫ О ПРОЕКТАХ</span><h2>Живые отзывы <span>о текущих проектах</span></h2></div>
-        <div class="rating-box review-note"><strong>✓</strong><span>ОПЫТ В ПРОЕКТАХ<small>результаты реализованных решений</small></span></div>
-      </div>
-      <div class="review-grid">
-        <article class="review-card">
-          <div class="review-top"><span class="review-avatar avatar-orange">P</span><div><strong>Pokleika Remont Pro</strong><small>сайт ремонтных услуг</small></div></div>
-          <p>Нужно было понятно показать весь комплекс услуг и не перегружать человека деталями. Получился аккуратный сайт, где легко разобраться в направлениях работ и быстро оставить заявку.</p>
-          <strong class="review-result">Структура услуг и заявка</strong>
-        </article>
-        <article class="review-card">
-          <div class="review-top"><span class="review-avatar avatar-green">Р</span><div><strong>РМЗ Нихард-Сервис</strong><small>промышленный B2B-сайт</small></div></div>
-          <p>Сложную промышленную тему удалось подать понятно и профессионально. Сайт показывает возможности производства, примеры работ и помогает заказчику сразу перейти к расчёту или отправке чертежа.</p>
-          <strong class="review-result">Деловая B2B-подача без лишних слов</strong>
-        </article>
-        <article class="review-card">
-          <div class="review-top"><span class="review-avatar avatar-blue">Ф</span><div><strong>Фазенда у озера</strong><small>сайт базы отдыха</small></div></div>
-          <p>Сайт передаёт атмосферу места и при этом решает практическую задачу: выбрать дом, посмотреть условия отдыха и отправить заявку на нужные даты. Всё выглядит цельно, спокойно и понятно.</p>
-          <strong class="review-result">Атмосфера и удобный выбор</strong>
-        </article>
-      </div>
-    </section>
-
-    <section class="section shell" id="packs">
-      <span class="section-kicker">ЧТО ДЕЛАЮ</span>
-      <h2>Цены <span>и форматы</span></h2>
-      <div class="package-grid">
-        <article class="package-card">
-          <h3>Лендинг</h3><p>Одна страница под услугу, акцию или рекламу. Одна цель: заявка.</p><strong class="package-price">от 12 000 ₽</strong>
-          <ul><li>8-12 блоков, анимация</li><li>Форма заявки и Метрика</li><li>Запуск Яндекс Директа</li></ul>
-          <a class="button button-secondary button-wide" href="#order">Узнать цену</a>
-        </article>
-        <article class="package-card package-featured">
-          <span class="floating-badge">АКЦИЯ -50%</span>
-          <h3>Сайт-визитка</h3><p>Для компаний и частных специалистов: о вас, услуги, цены, контакты.</p><strong class="package-price accent">5 000 ₽ <s>10 000 ₽</s></strong>
-          <ul><li>От одной до нескольких страниц</li><li>Форма связи и кнопки звонка</li><li>Адаптив под телефоны</li></ul>
-          <a class="button button-primary button-wide" href="#order">Забрать по акции</a>
-        </article>
-        <article class="package-card">
-          <h3>Каталог и магазин</h3><p>Товары с категориями и ценами, корзина и приём заказов.</p><strong class="package-price">от 20 000 ₽</strong>
-          <ul><li>Фильтры и карточки товаров</li><li>Онлайн-оплата и уведомления</li><li>Удобное наполнение</li></ul>
-          <a class="button button-secondary button-wide" href="#order">Узнать цену</a>
-        </article>
-      </div>
-      <div class="tag-row"><span>Доработка сайтов</span><span>Яндекс Директ</span><span>Метрика с целями</span><span>Карточки на Картах и 2ГИС</span><span>Telegram-боты</span><span>Парсеры</span><a href="price/" data-href-en="price-en/" data-href-ru="price/">Все цены →</a></div>
-      <form class="lead-form mobile-lead-form" id="mobile-order" novalidate>
-        <span class="mono-label">ЗАЯВКА · 30 СЕКУНД</span>
-        <h2>Узнайте стоимость вашего сайта</h2>
-        <fieldset>
-          <legend>Какой сайт нужен</legend>
-          <div class="choice-grid">
-            <label><input type="radio" name="mobile-site-type" value="Лендинг"><span>Лендинг</span></label>
-            <label><input type="radio" name="mobile-site-type" value="Визитка" checked><span>Визитка -50%</span></label>
-            <label><input type="radio" name="mobile-site-type" value="Магазин"><span>Магазин</span></label>
-            <label><input type="radio" name="mobile-site-type" value="Не знаю"><span>Пока не знаю</span></label>
+    <section class="benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="wrap">
+        <h2 id="benefits-title" data-en="Why ARELT">Почему ARELT</h2>
+        <div class="benefit-grid">
+          <div>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 32 32">
+              <rect x="3" y="5" width="26" height="22" rx="4"/>
+              <path d="M3 11h26M8 8h.1M12 8h.1M14 16l5 3-5 3z"/>
+            </svg>
+            <h3 data-en="Free demo">Бесплатное демо</h3>
+            <p data-en="Choose a part of your site to try out and we’ll show you how it works.">Вы выбираете, какую часть сайта хотите увидеть. Мы показываем, как она работает.</p>
           </div>
-        </fieldset>
-        <label class="field">Имя<input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required><small class="error">Введите имя</small></label>
-        <label class="field">Телефон<input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required><small class="error">Введите телефон</small></label>
-        <input class="form-trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="consent"><input type="checkbox" name="consent" required><span>Даю <a href="consent.html" data-href-en="consent-en.html" data-href-ru="consent.html">согласие на обработку персональных данных</a> и ознакомлен с <a href="privacy.html" data-href-en="privacy-en.html" data-href-ru="privacy.html">политикой конфиденциальности</a></span></label>
-        <button class="button button-primary button-wide" type="submit">Узнать стоимость</button>
-        <p class="form-note">Бесплатная консультация, без обязательств.</p>
-        <div class="form-status" role="status" aria-live="polite"></div>
-      </form>
-    </section>
-
-    <section class="section works-section" id="works">
-      <div class="shell">
-        <div class="works-heading"><div><span class="section-kicker">ПОРТФОЛИО · РЕАЛЬНЫЕ ПРОЕКТЫ</span><h2>От лендингов <span>до корпоративных систем →</span></h2></div><div class="carousel-controls"><button type="button" id="work-prev" aria-label="Предыдущие работы">←</button><button type="button" id="work-next" aria-label="Следующие работы">→</button></div></div>
-      </div>
-      <div class="work-track" id="work-track" tabindex="0" aria-label="Проекты Kodvolt Digital, листайте вбок">
-        <article class="work-card"><a href="https://pokleika-remont-pro78.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/pokleika.png" alt="Длинное превью сайта pokleika-remont-pro" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>РЕМОНТ И ОТДЕЛКА</small><h3>pokleika-remont-pro</h3><p>Корпоративный сайт услуг</p></div></a></article>
-        <article class="work-card"><a href="https://rmznihard.com/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/rmz-nihard.png" alt="Длинное превью сайта РМЗ НИХАРД-СЕРВИС" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ПРОМЫШЛЕННОСТЬ</small><h3>РМЗ НИХАРД-СЕРВИС</h3><p>Корпоративный B2B-сайт</p></div></a></article>
-        <article class="work-card"><a href="https://cdek-busines.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/cdek.png" alt="Длинное превью сайта CDEK для бизнеса" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ЛОГИСТИКА</small><h3>CDEK для бизнеса</h3><p>Многостраничный B2B-сервис</p></div></a></article>
-        <article class="work-card"><a href="https://fazenda-glubokoe.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/fazenda.png" alt="Длинное превью сайта Фазенда у озера" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ТУРИЗМ И ОТДЫХ</small><h3>Фазенда у озера</h3><p>Сайт базы отдыха с квизом</p></div></a></article>
-        <article class="work-card"><a href="https://renoxhome.com/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/renoxhome.png" alt="Превью сайта Renox Painting" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>УСЛУГИ ДЛЯ ДОМА · США</small><h3>Renox Painting</h3><p>Сайт услуг для рынка США</p></div></a></article>
-        <article class="work-card"><a href="https://ритуалоптсервис.рф/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/ritual-opt-service.png" alt="Превью сайта Ритуал Опт Сервис" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ОПТОВЫЕ ПОСТАВКИ</small><h3>Ритуал Опт Сервис</h3><p>Корпоративный каталог для B2B</p></div></a></article>
-        <article class="work-card"><a href="https://krepkiidom74.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/krepkiidom.png" alt="Длинное превью сайта КрепкийДом" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>СТРОИТЕЛЬСТВО</small><h3>КрепкийДом</h3><p>Корпоративный сайт компании</p></div></a></article>
-        <article class="work-card"><a href="https://chaiton.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/chaiton.png" alt="Длинное превью сайта Чайтон" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ПРОИЗВОДСТВО · FMCG</small><h3>Чайтон</h3><p>Корпоративный сайт производителя</p></div></a></article>
-        <article class="work-card"><a href="https://nalogi-help-24hours.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/nalogi-help-24hours.png" alt="Длинное превью сайта Налоги 24/7" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>НАЛОГОВЫЙ КОНСАЛТИНГ</small><h3>Налоги 24/7</h3><p>Экспертный сайт с базой статей</p></div></a></article>
-        <article class="work-card"><a href="https://domashniy-market.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/domashniy-market.png" alt="Длинное превью сайта Домашний Маркет" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ДОСТАВКА ПРОДУКТОВ</small><h3>Домашний Маркет</h3><p>Интернет-магазин с доставкой</p></div></a></article>
-        <article class="work-card"><a href="https://sibir-rf.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/sibir-rf.png" alt="Длинное превью сайта Сибирь" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ИНЖЕНЕРНЫЕ СИСТЕМЫ</small><h3>Сибирь</h3><p>Каталог продукции с заявками</p></div></a></article>
-        <article class="work-card"><a href="https://lacre.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/lacre.png" alt="Длинное превью интернет-магазина LAC’RE" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>BEAUTY · E-COMMERCE</small><h3>LAC’RE</h3><p>Интернет-магазин материалов для ногтей</p></div></a></article>
-        <article class="work-card"><a href="https://deliantrans.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/deliantrans.png" alt="Длинное превью сайта Делиан Транс" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ГРУЗОПЕРЕВОЗКИ</small><h3>Делиан Транс</h3><p>Сайт транспортной компании</p></div></a></article>
-        <article class="work-card"><a href="https://corianspb.ru/" target="_blank" rel="noopener"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/corianspb.png" alt="Длинное превью сайта Stone Atelier" loading="lazy" decoding="async"><span>Открыть ↗</span></div><div class="work-meta"><small>ИЗДЕЛИЯ ИЗ КАМНЯ</small><h3>Stone Atelier</h3><p>Сайт производства с каталогом</p></div></a></article>
-        <article class="work-card"><div class="work-phone"><img class="work-pan" src="assets/portfolio/screens/optiai.svg" alt="Схематичное превью закрытой CRM OptiAi"><span>Закрытый проект</span></div><div class="work-meta"><small>ВНУТРЕННИЙ ПРОДУКТ</small><h3>CRM для OptiAi</h3><p>Закрытая система без публичной ссылки</p></div></article>
-      </div>
-      <div class="shell work-progress" aria-hidden="true"><i id="work-progress-bar"></i></div>
-      <div class="shell metrics-grid">
-        <div><strong>15 проектов</strong><span>в портфолио</span></div><div><strong>B2B + B2C</strong><span>проекты для разных рынков</span></div><div><strong>Сайты + CRM</strong><span>от презентации до бизнес-системы</span></div><div><strong>По всему миру</strong><span>работа с компаниями удалённо</span></div>
+          <div>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 32 32">
+              <path d="M4 27h6v-7h7v-7h7V6h5M4 10l3 3 7-8"/>
+            </svg>
+            <h3 data-en="Pay in stages">Оплата по этапам</h3>
+            <p data-en="We agree on the price up front. You can split payments by milestone or use Avito for the transaction.">Фиксируем цену до старта. Можно разбить оплату на части и оформить сделку через Авито.</p>
+          </div>
+          <div>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 32 32">
+              <path d="M16 5H8a4 4 0 0 0-4 4v15a4 4 0 0 0 4 4h15a4 4 0 0 0 4-4v-8"/>
+              <path d="M12 20l1-5L24 4a3 3 0 0 1 4 4L17 19zM21 7l4 4"/>
+            </svg>
+            <h3 data-en="Five revisions included">Пять правок в цене</h3>
+            <p data-en="Review the design and tell us what to change. Five revisions are part of your quote.">Покажем макет, обсудим ваши замечания и внесём до пяти правок без доплаты.</p>
+          </div>
+          <div>
+            <svg class="icon" aria-hidden="true" viewBox="0 0 32 32">
+              <path d="M16 3C12 6 8 7 5 7v8c0 6 4 11 11 14 7-3 11-8 11-14V7c-3 0-7-1-11-4zM11 16l3.5 3.5L21 13"/>
+            </svg>
+            <h3 data-en="30-day warranty">30 дней гарантии</h3>
+            <p data-en="The warranty starts at launch. You get the source files and full access to your site.">Гарантия действует с момента запуска. Все файлы проекта и доступы остаются у вас.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section shell comparison-section">
-      <span class="section-kicker">ЗАЧЕМ БИЗНЕСУ САЙТ</span>
-      <h2>Клиент выбирает того, <span>кого понял за 10 секунд</span></h2>
-      <div class="comparison-stack">
-        <article class="comparison-card muted-card"><h3>БЕЗ САЙТА</h3><p><i>×</i> Клиент видит только номер и адрес и звонит тому, у кого есть цены и примеры</p><p><i>×</i> Некуда вести рекламу, деньги уходят на клики без заявок</p><p><i>×</i> Непонятно, откуда приходят клиенты и что работает</p></article>
-        <article class="comparison-card accent-card"><h3>С САЙТОМ</h3><p><i>✓</i> Понятное предложение, цены и примеры работ, человек решает сразу</p><p><i>✓</i> Кнопка связи на каждом экране, заявки сразу в мессенджер</p><p><i>✓</i> Яндекс Метрика с целями показывает, сколько заявок дал сайт</p></article>
+    <section class="section" id="packs">
+      <div class="wrap split">
+        <div>
+          <h2 data-en="Services & pricing">Услуги и цены</h2>
+          <p data-en="We agree on the scope, price and launch date before starting. You can pay in stages.">До старта согласуем объём работ, стоимость и дату запуска. Платить можно по этапам.</p>
+          <a class="link" data-page="price" href="price/"><span data-en="View all services">Полный прайс</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="rates">
+          <a href="services/business-card/" data-service="business-card">
+            <div>
+              <h3 data-en="One-page site">Сайт-визитка</h3>
+              <p data-en="Up to five sections, a contact form and analytics">До пяти блоков, форма связи и Метрика</p>
+            </div>
+            <strong><span data-en="₽7,500">7 500 ₽</span></strong>
+            <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="services/landing/" data-service="landing">
+            <div>
+              <h3 data-en="Landing page">Лендинг</h3>
+              <p data-en="A campaign page for one product or service">Страница для рекламы одной услуги или продукта</p>
+            </div>
+            <strong><span data-en="from ₽12,000">от 12 000 ₽</span></strong>
+            <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="services/company/" data-service="company">
+            <div>
+              <h3 data-en="Company website">Сайт компании</h3>
+              <p data-en="A dedicated page for each service">Отдельные страницы для каждого направления</p>
+            </div>
+            <strong><span data-en="from ₽16,000">от 16 000 ₽</span></strong>
+            <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="services/catalog/" data-service="catalog">
+            <div>
+              <h3 data-en="Product catalog">Сайт с каталогом</h3>
+              <p data-en="Product pages, prices and filters">Карточки товаров, цены и фильтры</p>
+            </div>
+            <strong><span data-en="from ₽20,000">от 20 000 ₽</span></strong>
+            <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="services/store/" data-service="store">
+            <div>
+              <h3 data-en="Online store">Интернет-магазин</h3>
+              <p data-en="Shopping cart, online payments and order alerts">Корзина, оплата онлайн и уведомления о заказах</p>
+            </div>
+            <strong><span data-en="from ₽40,000">от 40 000 ₽</span></strong>
+            <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="services/web-app/" data-service="web-app">
+            <div>
+              <h3 data-en="Web application">Веб-приложение</h3>
+              <p data-en="Track customers, inquiries or finances">Учёт клиентов, заявок или финансов</p>
+            </div>
+            <strong><span data-en="from ₽45,000">от 45 000 ₽</span></strong>
+            <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <a href="services/crm/" data-service="crm">
+            <div>
+              <h3 data-en="Custom CRM">CRM-система</h3>
+              <p data-en="Customers, deals and team tasks">Клиенты, сделки и задачи менеджеров</p>
+            </div>
+            <strong><span data-en="from ₽100,000">от 100 000 ₽</span></strong>
+            <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+          </a>
+        </div>
       </div>
     </section>
 
-    <section class="section shell" id="process">
-      <span class="section-kicker">КАК РАБОТАЕМ</span>
-      <h2>Четыре шага <span>до запуска</span></h2>
-      <div class="process-grid">
-        <article><b>1</b><h3>Обсуждаем задачу</h3><p>Что продаёте, кто ваши клиенты, какие сайты нравятся.</p></article>
-        <article><b>2</b><h3>Согласуем цену и срок</h3><p>До начала фиксируем состав работ, стоимость и дату запуска.</p></article>
-        <article><b>3</b><h3>Показываю по этапам</h3><p>Вносим правки по ходу, вы видите результат заранее.</p></article>
-        <article><b>4</b><h3>Запуск и доступы</h3><p>Публикую сайт и передаю все доступы и файлы.</p></article>
+    <section id="process" class="section">
+      <div class="wrap split">
+        <div>
+          <h2 data-en="Our process">Как работаем</h2>
+          <p data-en="I’m Vladimir Nedosekin. You work with me directly from our first call to the final handover.">Я Владимир Недосекин. От первого звонка до передачи сайта вы работаете со мной напрямую.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3 data-en="The brief">Задача</h3>
+            <p data-en="We look at what your customers need to do, from choosing a product to booking a stay.">Обсудим, кто ваши клиенты и что им важно сделать на сайте. Например, выбрать товар или забронировать дом.</p>
+          </li>
+          <li>
+            <h3 data-en="The estimate">Смета</h3>
+            <p data-en="I suggest a format, outline the milestones and confirm the price. You can use Avito for the transaction.">Предложу формат сайта, распишу этапы и зафиксирую цену. По желанию оформим сделку через Авито.</p>
+          </li>
+          <li>
+            <h3 data-en="Design and development">Дизайн и разработка</h3>
+            <p data-en="I share the design, build the pages and test them on phones and desktops. Five revisions are included.">Покажу макет, соберу страницы и проверю их на телефоне и компьютере. В стоимость входят пять правок.</p>
+          </li>
+          <li>
+            <h3 data-en="Launch">Запуск</h3>
+            <p data-en="I publish your website and hand over the source files and all access credentials. The warranty runs for 30 days.">Опубликую сайт и передам вам исходные файлы и все доступы. Гарантия действует 30 дней.</p>
+          </li>
+        </ol>
       </div>
-      <div class="guarantee-grid"><div><span>▣</span><strong>Безопасная сделка</strong><small>можем провести через Avito</small></div><div><span>◇</span><strong>30 дней гарантии</strong><small>после сдачи сайта</small></div><div><span>✎</span><strong>5 правок</strong><small>бесплатно, входят в цену</small></div><div><span>▢</span><strong>Сайт ваш</strong><small>все доступы и файлы проекта</small></div></div>
     </section>
 
-    <section class="section shell faq-section" id="faq">
-      <div><span class="section-kicker">ВОПРОСЫ</span><h2>Отвечаю <span>честно</span></h2></div>
-      <div class="faq-list">
-        <details open><summary>Сколько стоит сайт?</summary><p>Сайт-визитка стоит 5 000 ₽ по акции, лендинг от 12 000 ₽, каталог или магазин от 20 000 ₽. Итоговую цену фиксируем до начала работ.</p></details>
-        <details><summary>Почему дешевле студий?</summary><p>Вы работаете напрямую с исполнителем. Без менеджерской цепочки и лишних накладных расходов.</p></details>
-        <details><summary>Что нужно от меня?</summary><p>Коротко рассказать о бизнесе, услугах и клиентах. Остальную структуру и материалы подготовим вместе.</p></details>
-        <details><summary>Можно провести сделку через Avito?</summary><p>Да. По вашему желанию оформим заказ через Avito, чтобы условия и оплата проходили на привычной площадке.</p></details>
-        <details><summary>Кому будет принадлежать сайт?</summary><p>Вам. После запуска вы получаете файлы и все доступы.</p></details>
+    <section class="section" id="faq">
+      <div class="wrap split">
+        <h2 data-en="Questions">Вопросы</h2>
+        <div>
+          <details name="faq">
+            <summary data-en="What do you need to get started?">Что нужно для начала?</summary>
+            <p data-en="Tell me about your business and share a couple of websites you like. If you have no copy or photos yet, we can plan the content together.">Расскажите о бизнесе и покажите пару сайтов, которые вам нравятся. Если текстов и фотографий пока нет, вместе решим, чем наполнить страницы.</p>
+          </details>
+          <details name="faq">
+            <summary data-en="Do I need a one-page site or a landing page?">Как выбрать между визиткой и лендингом?</summary>
+            <p data-en="A one-page site introduces your business, services and prices. A landing page focuses on one offer for a specific campaign.">Визитка знакомит с вами, услугами и ценами. Лендинг подробнее раскрывает одно предложение и подходит для рекламной кампании.</p>
+          </details>
+          <details name="faq">
+            <summary data-en="Can I see a demo?">Можно посмотреть демоверсию?</summary>
+            <p data-en="Yes, the demo is free. We’ll agree on which part to show during the consultation.">Да, демоверсия бесплатная. На консультации обсудим, какую часть проекта показать в первую очередь.</p>
+          </details>
+          <details name="faq">
+            <summary data-en="Who owns the website?">Кому будет принадлежать сайт?</summary>
+            <p data-en="You do. Once you have the files and credentials, you can choose who supports the site.">Вам. После запуска вы получите файлы и доступы и сможете передать поддержку любому специалисту.</p>
+          </details>
+          <details name="faq">
+            <summary data-en="Can you update an existing website?">Можно доработать существующий сайт?</summary>
+            <p data-en="Yes. Send the link and a list of changes. I can quote for a one-off update or monthly support.">Да. Пришлите ссылку и список изменений. Оценю разовую доработку или предложу ежемесячную поддержку.</p>
+          </details>
+        </div>
       </div>
     </section>
 
-    <section class="section shell" id="order">
-      <div class="final-cta">
-        <span class="section-kicker">СЛЕДУЮЩИЙ ШАГ</span>
-        <h2>Обсудим ваш сайт? <span>Консультация бесплатно</span></h2>
-        <p>Расскажите о бизнесе — назову цену и срок. Позвоните или напишите в MAX, а если удобнее, оставьте номер, и я перезвоню.</p>
-        <a class="final-phone" href="tel:+79010121020" data-phone>+7 901 012-10-20</a>
-        <div class="final-actions"><a class="button button-primary" href="#hero-order">Оставить заявку</a><a class="button button-secondary" href="https://max.ru/u/f9LHodD0cOKxoexC4Zn_zN4U-6ZvrE-Anx_vbmz01BCFzFjAOG4cpXExN9I" target="_blank" rel="noopener">Написать в MAX</a><a class="button button-secondary" href="tel:+79010121020">Позвонить</a></div>
+    <section class="section" id="order">
+      <div class="wrap split">
+        <div>
+          <h2 data-en="Start a project">Обсудить проект</h2>
+          <p data-en="Leave your number and I’ll call to discuss your plans, cost and timing. The consultation is free.">Оставьте номер, я перезвоню и сориентирую по цене и срокам. Консультация бесплатная.</p>
+          <a class="contact" href="tel:+79010121020">+7 901 012-10-20</a>
+          <a class="link" href="https://max.ru/u/f9LHodD0cOKxoexC4Zn_zN4U-6ZvrE-Anx_vbmz01BCFzFjAOG4cpXExN9I" target="_blank" rel="noopener"><span data-en="Message via MAX">Написать в MAX</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <div class="lead-panel">
+        <form class="lead-form" id="hero-order" action="/api/lead" method="post" novalidate>
+          <label for="service" id="service-label" data-en="Which service do you need?">Какая услуга нужна?</label>
+          <select name="siteType" id="service">
+            <option value="Не знаю" data-en="Help me choose" data-price-ru="Бесплатно" data-price-en="Free">Нужна консультация</option>
+            <optgroup label="Сайты" data-ru-label="Сайты" data-en-label="Websites">
+              <option value="Визитка" data-slug="business-card" data-en="One-page site" data-price-ru="7 500 ₽" data-price-en="₽7,500">Сайт-визитка</option>
+              <option value="Лендинг" data-slug="landing" data-en="Landing page" data-price-ru="от 12 000 ₽" data-price-en="from ₽12,000">Лендинг</option>
+              <option value="Многостраничный сайт" data-slug="company" data-en="Company website" data-price-ru="от 16 000 ₽" data-price-en="from ₽16,000">Сайт компании</option>
+              <option value="Каталог" data-slug="catalog" data-en="Product catalog" data-price-ru="от 20 000 ₽" data-price-en="from ₽20,000">Сайт с каталогом</option>
+              <option value="Магазин" data-slug="store" data-en="Online store" data-price-ru="от 40 000 ₽" data-price-en="from ₽40,000">Интернет-магазин</option>
+            </optgroup>
+            <optgroup label="Реклама и продвижение" data-ru-label="Реклама и продвижение" data-en-label="Advertising">
+              <option value="Яндекс Директ" data-slug="direct" data-en="Yandex Direct" data-price-ru="от 7 000 ₽" data-price-en="from ₽7,000">Яндекс Директ</option>
+              <option value="Яндекс Метрика" data-slug="metrica" data-en="Yandex Metrica" data-price-ru="от 2 000 ₽" data-price-en="from ₽2,000">Яндекс Метрика</option>
+            </optgroup>
+            <optgroup label="Боты и автоматизация" data-ru-label="Боты и автоматизация" data-en-label="Bots and automation">
+              <option value="Уведомления о заявках" data-slug="alerts" data-en="Lead alerts" data-price-ru="от 2 500 ₽" data-price-en="from ₽2,500">Уведомления о заявках</option>
+              <option value="Telegram-бот" data-slug="telegram" data-en="Telegram bot" data-price-ru="от 9 000 ₽" data-price-en="from ₽9,000">Telegram-бот</option>
+            </optgroup>
+            <optgroup label="Приложения и CRM" data-ru-label="Приложения и CRM" data-en-label="Apps and CRM">
+              <option value="Приложение" data-slug="web-app" data-en="Web application" data-price-ru="от 45 000 ₽" data-price-en="from ₽45,000">Веб-приложение</option>
+              <option value="Мобильное приложение" data-slug="mobile-app" data-en="Mobile app" data-price-ru="от 90 000 ₽" data-price-en="from ₽90,000">Мобильное приложение</option>
+              <option value="CRM" data-slug="crm" data-en="Custom CRM" data-price-ru="от 100 000 ₽" data-price-en="from ₽100,000">CRM-система</option>
+            </optgroup>
+            <optgroup label="Поддержка" data-ru-label="Поддержка" data-en-label="Support">
+              <option value="Техподдержка сайта" data-slug="support" data-en="Website support" data-price-ru="от 2 500 ₽/мес" data-price-en="from ₽2,500/mo">Техподдержка сайта</option>
+              <option value="Разовая правка" data-slug="edit" data-en="One-off edit" data-price-ru="от 700 ₽" data-price-en="from ₽700">Разовая правка</option>
+            </optgroup>
+          </select>
+          <label for="name" data-en="Your name">Ваше имя</label>
+          <input id="name" name="name" autocomplete="name" maxlength="80" aria-describedby="name-error" required>
+          <small id="name-error" data-en="Enter at least two characters." hidden>Введите имя, минимум два символа.</small>
+          <label for="phone" data-en="Phone number">Телефон</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="24" placeholder="+7 (___) ___-__-__" aria-describedby="phone-error" required>
+          <small id="phone-error" data-en="Check the phone number, including the area code." hidden>Проверьте номер телефона с кодом города или оператора.</small>
+          <input hidden name="website" autocomplete="off" tabindex="-1">
+          <div class="consent">
+            <input id="consent" type="checkbox" name="consent" required aria-describedby="consent-error">
+            <label for="consent"><span data-en="I agree to the">Даю согласие на</span> <a data-page="consent" href="consent.html" target="_blank" rel="noopener" data-en="processing of my personal data">обработку персональных данных</a> <span data-en="and have read the">и ознакомлен с</span> <a data-page="privacy" href="privacy.html" target="_blank" rel="noopener" data-en="privacy policy">политикой конфиденциальности</a>.</label>
+          </div>
+          <small id="consent-error" data-en="Consent is required to send the request." hidden>Для отправки заявки нужно ваше согласие.</small>
+          <button type="submit" class="btn primary"><span data-en="Request a call">Заказать звонок</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <p class="status" role="status"></p>
+        </form>
+        <div id="vordo-mount" hidden>
+          <template id="vordo-embed">
+            <script src="http://localhost:4120/vordo-forms.js" data-vordo="d0a613d904507ff26da702c104fd711135a9" defer></script>
+          </template>
+        </div>
+        </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer"><div class="shell"><span>© <span data-site>Kodvolt Digital</span> · сайты и цифровые системы</span><nav aria-label="Ссылки в подвале"><a href="#top">Наверх</a><a href="privacy.html" data-href-en="privacy-en.html" data-href-ru="privacy.html">Политика конфиденциальности</a><a href="price/" data-href-en="price-en/" data-href-ru="price/">Прайс</a><a href="#order">Заказать сайт</a></nav></div></footer>
-
-  <div class="desktop-fab is-hidden" id="desktop-fab"><a class="button button-primary" href="#order">Узнать цену</a></div>
-  <div class="mobile-bar" aria-label="Быстрые действия"><a href="tel:+79010121020" aria-label="Позвонить">☎</a><a href="https://max.ru/u/f9LHodD0cOKxoexC4Zn_zN4U-6ZvrE-Anx_vbmz01BCFzFjAOG4cpXExN9I" target="_blank" rel="noopener">MAX</a><a class="mobile-primary" href="#mobile-order">Узнать цену</a></div>
-  <script src="script.js?v=20261112-portfolio"></script>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><img loading="lazy" src="logo-arelt.svg?v=2" width="1217" height="440" alt="ARELT"></a>
+      <a href="price/" data-page="price" data-en="Pricing">Прайс</a>
+      <a href="privacy.html" data-page="privacy" data-en="Privacy policy">Политика конфиденциальности</a>
+      <a href="#top" class="link"><span data-en="Back to top">Наверх</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>

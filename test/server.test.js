@@ -21,7 +21,7 @@ test('serves the Netrun application and lead endpoint', async () => {
 
     const home = await fetch(`${baseUrl}/`);
     assert.equal(home.status, 200);
-    assert.match(await home.text(), /Kodvolt Digital/);
+    assert.match(await home.text(), /ARELT/);
 
     const englishPrice = await fetch(`${baseUrl}/price-en/`);
     assert.equal(englishPrice.status, 200);

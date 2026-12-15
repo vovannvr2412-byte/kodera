@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T20:31:47.406Z",
+  "title": "Design System: ARELT",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "displayName": "Графит",
+        "role": "primary",
+        "canonical": "#171c24",
+        "tonalRamp": [
+          "oklch(15% 0.009 255)",
+          "oklch(26% 0.017 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(50% 0.030 255)",
+          "oklch(62% 0.028 255)",
+          "oklch(74% 0.021 255)",
+          "oklch(86% 0.013 255)",
+          "oklch(95% 0.005 255)"
+        ]
+      },
+      "muted": {
+        "displayName": "Сланец",
+        "role": "neutral",
+        "canonical": "#465264",
+        "tonalRamp": [
+          "oklch(15% 0.009 255)",
+          "oklch(26% 0.017 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(50% 0.030 255)",
+          "oklch(62% 0.028 255)",
+          "oklch(74% 0.021 255)",
+          "oklch(86% 0.013 255)",
+          "oklch(95% 0.005 255)"
+        ]
+      },
+      "line": {
+        "displayName": "Серебро",
+        "role": "neutral",
+        "canonical": "#dce1e8",
+        "tonalRamp": [
+          "oklch(15% 0.009 255)",
+          "oklch(26% 0.017 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(50% 0.030 255)",
+          "oklch(62% 0.028 255)",
+          "oklch(74% 0.021 255)",
+          "oklch(86% 0.013 255)",
+          "oklch(95% 0.005 255)"
+        ]
+      },
+      "paper": {
+        "displayName": "Холодный серый",
+        "role": "neutral",
+        "canonical": "#f5f7fa",
+        "tonalRamp": [
+          "oklch(15% 0.009 255)",
+          "oklch(26% 0.017 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(50% 0.030 255)",
+          "oklch(62% 0.028 255)",
+          "oklch(74% 0.021 255)",
+          "oklch(86% 0.013 255)",
+          "oklch(95% 0.005 255)"
+        ]
+      },
+      "white": {
+        "displayName": "Белый",
+        "role": "neutral",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 255)",
+          "oklch(26% 0.000 255)",
+          "oklch(38% 0.000 255)",
+          "oklch(50% 0.000 255)",
+          "oklch(62% 0.000 255)",
+          "oklch(74% 0.000 255)",
+          "oklch(86% 0.000 255)",
+          "oklch(95% 0.000 255)"
+        ]
+      },
+      "focus": {
+        "displayName": "Стальной синий",
+        "role": "secondary",
+        "canonical": "#42638d",
+        "tonalRamp": [
+          "oklch(15% 0.024 255)",
+          "oklch(26% 0.044 255)",
+          "oklch(38% 0.066 255)",
+          "oklch(50% 0.080 255)",
+          "oklch(62% 0.076 255)",
+          "oklch(74% 0.056 255)",
+          "oklch(86% 0.034 255)",
+          "oklch(95% 0.014 255)"
+        ]
+      },
+      "field": {
+        "displayName": "Фон поля",
+        "role": "neutral",
+        "canonical": "#fafbfd",
+        "tonalRamp": [
+          "oklch(15% 0.009 255)",
+          "oklch(26% 0.017 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(50% 0.030 255)",
+          "oklch(62% 0.028 255)",
+          "oklch(74% 0.021 255)",
+          "oklch(86% 0.013 255)",
+          "oklch(95% 0.005 255)"
+        ]
+      },
+      "switch": {
+        "displayName": "Фон переключателя",
+        "role": "neutral",
+        "canonical": "#e9edf2",
+        "tonalRamp": [
+          "oklch(15% 0.009 255)",
+          "oklch(26% 0.017 255)",
+          "oklch(38% 0.025 255)",
+          "oklch(50% 0.030 255)",
+          "oklch(62% 0.028 255)",
+          "oklch(74% 0.021 255)",
+          "oklch(86% 0.013 255)",
+          "oklch(95% 0.005 255)"
+        ]
+      },
+      "error": {
+        "displayName": "Ошибка",
+        "role": "error",
+        "canonical": "#a32327",
+        "tonalRamp": [
+          "oklch(15% 0.048 26)",
+          "oklch(26% 0.088 26)",
+          "oklch(38% 0.131 26)",
+          "oklch(50% 0.160 26)",
+          "oklch(62% 0.152 26)",
+          "oklch(74% 0.112 26)",
+          "oklch(86% 0.067 26)",
+          "oklch(95% 0.029 26)"
+        ]
+      },
+      "success": {
+        "displayName": "Подтверждение",
+        "role": "success",
+        "canonical": "#176745",
+        "tonalRamp": [
+          "oklch(15% 0.033 155)",
+          "oklch(26% 0.061 155)",
+          "oklch(38% 0.090 155)",
+          "oklch(50% 0.110 155)",
+          "oklch(62% 0.104 155)",
+          "oklch(74% 0.077 155)",
+          "oklch(86% 0.046 155)",
+          "oklch(95% 0.020 155)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Заголовок страницы",
+        "purpose": "Первый экран"
+      },
+      "headline": {
+        "displayName": "Заголовок раздела",
+        "purpose": "Основные разделы"
+      },
+      "title": {
+        "displayName": "Название",
+        "purpose": "Проект или услуга"
+      },
+      "body": {
+        "displayName": "Текст",
+        "purpose": "Основное описание"
+      },
+      "label": {
+        "displayName": "Подпись",
+        "purpose": "Кнопки и подписи полей"
+      }
+    },
+    "shadows": [
+      {
+        "name": "segment",
+        "value": "0 1px 4px #18263b24",
+        "purpose": "Выбранный сегмент"
+      },
+      {
+        "name": "phone",
+        "value": "0 13px 36px #17283936",
+        "purpose": "Телефон в галерее"
+      },
+      {
+        "name": "menu",
+        "value": "0 20px 24px #151e2f12",
+        "purpose": "Мобильная навигация"
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.23, 1, .32, 1)",
+        "purpose": "Кривая замедления"
+      },
+      {
+        "name": "press",
+        "value": ".16s",
+        "purpose": "Нажатие"
+      },
+      {
+        "name": "icon",
+        "value": ".22s",
+        "purpose": "Стрелка"
+      },
+      {
+        "name": "phone",
+        "value": ".4s",
+        "purpose": "Подъём телефона"
+      },
+      {
+        "name": "text",
+        "value": ".55s",
+        "purpose": "Вводный текст"
+      },
+      {
+        "name": "sculpture",
+        "value": ".85s",
+        "purpose": "Появление знака"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1050px"
+      },
+      {
+        "name": "menu",
+        "value": "930px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      },
+      {
+        "name": "narrow",
+        "value": "370px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Основная кнопка",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Переход к работам.",
+      "html": "<a href=\"#works\" class=\"ds-button-primary\">Смотреть проекты<svg aria-hidden=\"true\" width=\"19\" height=\"19\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></a>",
+      "css": ".ds-button-primary{font:500 1rem/1.55 Manrope,sans-serif;color:var(--ink,#171c24);box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 23px;font-size:15px;font-weight:650;text-decoration:none;border-radius:14px;transition:transform .16s var(--ease,cubic-bezier(.23,1,.32,1)),background-color .18s ease;background:var(--ink,#171c24);color:white}.ds-button-primary:hover{background:#333e4b}.ds-button-primary:active{transform:scale(.97)}.ds-button-primary svg{transition:transform .22s var(--ease,cubic-bezier(.23,1,.32,1))}.ds-button-primary:hover svg{transform:translateX(3px)} .ds-button-primary:focus-visible,.ds-button-primary :focus-visible{outline:3px solid var(--focus,#42638d);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-primary,.ds-button-primary *{transition:none!important}}"
+    },
+    {
+      "name": "Дополнительная кнопка",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Переход к прайсу.",
+      "html": "<a href=\"price/\" class=\"ds-button-secondary\">Узнать цены</a>",
+      "css": ".ds-button-secondary{font:500 1rem/1.55 Manrope,sans-serif;color:var(--ink,#171c24);box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 23px;font-size:15px;font-weight:650;text-decoration:none;border-radius:14px;transition:transform .16s var(--ease,cubic-bezier(.23,1,.32,1)),background-color .18s ease;background:white;border:1px solid #d2d8e0}.ds-button-secondary:hover{background:#f4f6fa}.ds-button-secondary:active{transform:scale(.97)} .ds-button-secondary:focus-visible,.ds-button-secondary :focus-visible{outline:3px solid var(--focus,#42638d);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-button-secondary,.ds-button-secondary *{transition:none!important}}"
+    },
+    {
+      "name": "Язык",
+      "kind": "nav",
+      "refersTo": "language",
+      "description": "Выбор локализации.",
+      "html": "<div class=\"ds-language\" role=\"group\" aria-label=\"Язык\"><button lang=\"ru\" aria-pressed=\"true\" type=\"button\">RU</button><button lang=\"en\" aria-pressed=\"false\" type=\"button\">EN</button></div>",
+      "css": ".ds-language{display:inline-flex;padding:3px;background:#e9edf2;border-radius:11px}.ds-language button{font:500 1rem/1.55 Manrope,sans-serif;color:var(--ink,#171c24);box-sizing:border-box;background:none;color:#536073;border:none;cursor:pointer;width:38px;min-height:29px;font-size:12px;font-weight:650;border-radius:8px;padding:0}.ds-language [aria-pressed=true]{background:white;color:var(--ink,#171c24);box-shadow:0 1px 4px #18263b24}.ds-language [aria-pressed=false]:hover{background:#f4f6fa}.ds-language button:active{transform:scale(.97)} .ds-language:focus-visible,.ds-language :focus-visible{outline:3px solid var(--focus,#42638d);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-language,.ds-language *{transition:none!important}}"
+    },
+    {
+      "name": "Телефон",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Поле обратной связи с видимой подписью.",
+      "html": "<label class=\"ds-field\">Телефон<input type=\"tel\" autocomplete=\"tel\" placeholder=\"+7 (___) ___-__-__\" required></label>",
+      "css": ".ds-field{font:500 1rem/1.55 Manrope,sans-serif;color:var(--ink,#171c24);box-sizing:border-box;display:grid;gap:8px;font-size:15px;font-weight:650}.ds-field input{font:500 1rem/1.55 Manrope,sans-serif;color:var(--ink,#171c24);box-sizing:border-box;width:100%;min-width:0;padding:12px 16px;min-height:54px;border-radius:12px;border:1px solid #bec7d3;background:#fafbfd;caret-color:var(--focus,#42638d);transition:border-color .16s ease}.ds-field [aria-invalid=true]{border-color:#b52e32} .ds-field:focus-visible,.ds-field :focus-visible{outline:3px solid var(--focus,#42638d);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-field,.ds-field *{transition:none!important}}"
+    },
+    {
+      "name": "Знак ARELT",
+      "kind": "nav",
+      "refersTo": "brand",
+      "description": "Ссылка на начало страницы.",
+      "html": "<a href=\"#top\" class=\"ds-brand\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"127\" height=\"46\" viewBox=\"0 0 1217 440\" role=\"img\">\n  <title>ARELT full logo</title>\n  <rect width=\"440\" height=\"440\" rx=\"99\" fill=\"#191A1D\"/>\n  <path fill=\"#C1C5CB\" fill-rule=\"evenodd\" d=\"M59 342.5 C96 280 145 199 189 138 C212 105 233 92 259.5 92 C285 92 302 105 312 133 L386 342.5 H286.5 L283 268.2 L133 338.6 C127.5 341.3 122 342.5 115 342.5 H59 Z M197.5 260.5 L251.5 171 L282.7 260.5 Z\"/>\n  <g fill=\"#191A1D\" fill-rule=\"evenodd\">\n    <path d=\"M580.5 139 H605.5 L665.5 266.5 H638.5 L625 236.5 H561 L547.5 266.5 H520.5 Z M570.5 215.5 H615 L593 167.5 Z\"/>\n    <path d=\"M700.5 139 H759 C791 139 810 153.5 810 181 C810 202 800 215 781 220.5 L814.5 266.5 H784 L754.5 224 H725.5 V266.5 H700.5 Z M725.5 161 H758.5 C775.5 161 784.5 168 784.5 181.5 C784.5 195 775.5 202.5 758.5 202.5 H725.5 Z\"/>\n    <path d=\"M861 139 H957.5 V161 H886 V191.5 H950.5 V212.5 H886 V244 H960 V266.5 H861 Z\"/>\n    <path d=\"M1009 139 H1034.5 V244 H1096 V266.5 H1009 Z\"/>\n    <path d=\"M1110.5 139 H1216.5 V161 H1176.5 V266.5 H1151 V161 H1110.5 Z\"/>\n  </g>\n</svg></a>",
+      "css": ".ds-brand{display:inline-flex;align-items:center;min-height:44px}.ds-brand:focus-visible{outline:3px solid #42638d;outline-offset:4px}"
+    },
+    {
+      "name": "Вопрос",
+      "kind": "custom",
+      "refersTo": "question",
+      "description": "Раскрытие ответа.",
+      "html": "<details class=\"ds-question\"><summary>Кому будет принадлежать сайт?</summary><p>Вам. После запуска вы получите файлы и доступы и сможете передать поддержку любому специалисту.</p></details>",
+      "css": ".ds-question{font:500 1rem/1.55 Manrope,sans-serif;color:var(--ink,#171c24);box-sizing:border-box;border-block:1px solid var(--line,#dce1e8)}.ds-question summary{display:flex;align-items:center;gap:20px;list-style:none;padding-block:24px;cursor:pointer;font-size:19px;font-weight:650}.ds-question summary:hover,.ds-question summary:active{color:var(--focus,#42638d)}.ds-question summary::after{content:'';margin-left:auto;width:18px;height:18px;flex:none;background:linear-gradient(currentColor 0 0) center/100% 2px no-repeat,linear-gradient(currentColor 0 0) center/2px 100% no-repeat;transition:transform .24s var(--ease,cubic-bezier(.23,1,.32,1))}.ds-question[open] summary::after{transform:rotate(45deg)}.ds-question p{margin:0;padding:0 5% 26px 0;color:var(--muted,#465264)} .ds-question:focus-visible,.ds-question :focus-visible{outline:3px solid var(--focus,#42638d);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-question,.ds-question *{transition:none!important}}"
+    },
+    {
+      "name": "Услуга",
+      "kind": "custom",
+      "refersTo": "service",
+      "description": "Строка с ценой и переходом к форме.",
+      "html": "<a class=\"ds-service\" href=\"#order\"><div><h3>Лендинг</h3><p>Страница для рекламы одной услуги или продукта</p></div><strong>от 12 000 ₽</strong><svg aria-hidden=\"true\" width=\"19\" height=\"19\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" viewBox=\"0 0 24 24\"><path d=\"M5 19 19 5M6 5h13v13\"/></svg></a>",
+      "css": ".ds-service{font:500 1rem/1.55 Manrope,sans-serif;color:var(--ink,#171c24);box-sizing:border-box;display:grid;grid-template-columns:1fr auto 20px;align-items:center;gap:20px;text-decoration:none;border-block:1px solid var(--line,#dce1e8);padding-block:26px}.ds-service h3{margin:0;font-size:clamp(20px,1.7vw,25px);font-weight:620;letter-spacing:-.03em;line-height:1.09}.ds-service p{margin:8px 0 0;color:var(--muted,#465264)}.ds-service strong{white-space:nowrap;font-size:18px;font-variant-numeric:tabular-nums}.ds-service:hover h3,.ds-service:active h3{color:var(--focus,#42638d)}.ds-service:hover svg{transform:translate(2px,-2px)} .ds-service:focus-visible,.ds-service :focus-visible{outline:3px solid var(--focus,#42638d);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-service,.ds-service *{transition:none!important}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Алюминиевая буква А",
+    "overview": "В шапке и подвале используется фирменный логотип ARELT с графитовым квадратом. На первом экране отдельная объёмная композиция из алюминиевых пластин.\n\nБелые и серебристые полосы занимают всю ширину страницы. В портфолио внимание переходит к экранам сайтов. Дальше тонкие линии и выровненные столбцы помогают сравнить услуги и цены.",
+    "keyCharacteristics": [
+      "Знак из матового алюминия на светлом фоне.",
+      "Крупный заголовок и две кнопки разного визуального веса.",
+      "Снимки сайтов в рамках телефонов и компактный список тех же работ."
+    ],
+    "rules": [],
+    "dos": [
+      "Do сохранять контур фокуса толщиной 3px с отступом 4px.",
+      "Do проверять обе локализации при ширине 370px, включая меню, цены и ошибки формы."
+    ],
+    "donts": [
+      "Don't добавлять экрану телефона вторую тень или обводить весь проект рамкой.",
+      "Don't показывать стрелку перехода у закрытого проекта без ссылки."
+    ]
+  }
+}

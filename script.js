@@ -1,501 +1,387 @@
-const englishText = {
-  'Перейти к содержанию': 'Skip to content',
-  'Работы': 'Work',
-  'Что делаю': 'Services',
-  'Как работаю': 'Process',
-  'Вопросы': 'FAQ',
-  'Заказать сайт': 'Start a project',
-  'Kodvolt Digital · сайты и системы': 'Kodvolt Digital · websites & systems',
-  'Ваш город · работаем по всей России': 'Based in Russia · working worldwide',
-  'Сайты, которые приводят': 'Websites that bring',
-  'клиентов': 'customers',
-  'в ваш бизнес': 'to your business',
-  'Лендинги, сайты-визитки и интернет-магазины под ключ: продающая структура, адаптив под телефоны, формы заявок и Яндекс Метрика.': 'Landing pages, company websites and online stores delivered end to end: conversion-focused structure, mobile adaptation, lead forms and analytics.',
-  'Смотреть работы': 'View work',
-  'Позвонить': 'Call',
-  'Сделка через Avito': 'Avito-secured deal',
-  'Оплата по этапам': 'Milestone payments',
-  'Гарантия 30 дней': '30-day warranty',
-  'АКЦИЯ': 'SPECIAL OFFER',
-  'Сайт-визитка под ключ': 'Turnkey company website',
-  'Дизайн, адаптив под телефоны, форма заявок, Метрика': 'Design, mobile adaptation, lead form and analytics',
-  'СКИДКА': 'OFF',
-  'Забрать по акции →': 'Claim the offer →',
-  'ЗАЯВКА · 30 СЕКУНД': 'REQUEST · 30 SECONDS',
-  'Узнайте стоимость вашего сайта': 'Get a quote for your website',
-  'Какой сайт нужен': 'What type of website do you need?',
-  'Лендинг': 'Landing page',
-  'Визитка -50%': 'Company site -50%',
-  'Магазин': 'Online store',
-  'Пока не знаю': 'Not sure yet',
-  'Имя': 'Name',
-  'Телефон': 'Phone',
-  'Введите имя': 'Enter your name',
-  'Введите телефон': 'Enter your phone number',
-  'Даю': 'I agree to the',
-  'согласие на обработку персональных данных': 'processing of my personal data',
-  'и ознакомлен с': 'and have read the',
-  'политикой конфиденциальности': 'Privacy Policy',
-  'Узнать стоимость': 'Get a quote',
-  'Бесплатная консультация, без обязательств.': 'Free consultation, no obligation.',
-  'Кофейни': 'Coffee shops',
-  'Кровля и фасады': 'Roofing & facades',
-  'Клининг': 'Cleaning',
-  'Эвакуаторы': 'Towing services',
-  'Химчистка': 'Dry cleaning',
-  'Мебель на заказ': 'Custom furniture',
-  'Бьюти-студии': 'Beauty studios',
-  'Автосервисы': 'Auto services',
-  'ОТЗЫВЫ О ПРОЕКТАХ': 'PROJECT FEEDBACK',
-  'Живые отзывы': 'Project feedback',
-  'о текущих проектах': 'from current work',
-  'ОПЫТ В ПРОЕКТАХ': 'PROJECT EXPERIENCE',
-  'результаты реализованных решений': 'results from delivered solutions',
-  'сайт ремонтных услуг': 'renovation services website',
-  'промышленный B2B-сайт': 'industrial B2B website',
-  'сайт базы отдыха': 'resort website',
-  'Нужно было понятно показать весь комплекс услуг и не перегружать человека деталями. Получился аккуратный сайт, где легко разобраться в направлениях работ и быстро оставить заявку.': 'The full range of services needed to be clear without overwhelming visitors. The result is a focused website where people can quickly understand the work and request a quote.',
-  'Структура услуг и заявка': 'Clear services and lead flow',
-  'РМЗ Нихард-Сервис': 'RMZ Nihard-Service',
-  'Сложную промышленную тему удалось подать понятно и профессионально. Сайт показывает возможности производства, примеры работ и помогает заказчику сразу перейти к расчёту или отправке чертежа.': 'A complex industrial offering is presented clearly and professionally. The website demonstrates production capabilities and work examples, then guides buyers directly to an estimate or drawing upload.',
-  'Деловая B2B-подача без лишних слов': 'Focused, professional B2B presentation',
-  'Фазенда у озера': 'Lakeside Fazenda',
-  'Сайт передаёт атмосферу места и при этом решает практическую задачу: выбрать дом, посмотреть условия отдыха и отправить заявку на нужные даты. Всё выглядит цельно, спокойно и понятно.': 'The website captures the atmosphere while keeping the booking journey practical: choose a house, review the terms and request the right dates. Everything feels calm, cohesive and clear.',
-  'Атмосфера и удобный выбор': 'Atmosphere and an easy choice',
-  'ЧТО ДЕЛАЮ': 'SERVICES',
-  'Цены': 'Pricing',
-  'и форматы': '& formats',
-  'Одна страница под услугу, акцию или рекламу. Одна цель: заявка.': 'One focused page for a service, campaign or ad. One goal: a qualified lead.',
-  'от 12 000 ₽': 'from ₽12,000',
-  '8-12 блоков, анимация': '8–12 sections and animation',
-  'Форма заявки и Метрика': 'Lead form and analytics',
-  'Запуск Яндекс Директа': 'Yandex Direct launch',
-  'Узнать цену': 'Get a quote',
-  'АКЦИЯ -50%': 'SPECIAL -50%',
-  'Сайт-визитка': 'Company website',
-  'Для компаний и частных специалистов: о вас, услуги, цены, контакты.': 'For companies and independent professionals: profile, services, pricing and contacts.',
-  'От одной до нескольких страниц': 'One or multiple pages',
-  'Форма связи и кнопки звонка': 'Contact form and call buttons',
-  'Адаптив под телефоны': 'Mobile-responsive layout',
-  'Забрать по акции': 'Claim the offer',
-  'Каталог и магазин': 'Catalog & store',
-  'Товары с категориями и ценами, корзина и приём заказов.': 'Products with categories and prices, shopping cart and order processing.',
-  'от 20 000 ₽': 'from ₽20,000',
-  'Фильтры и карточки товаров': 'Filters and product pages',
-  'Онлайн-оплата и уведомления': 'Online payments and notifications',
-  'Удобное наполнение': 'Easy content management',
-  'Доработка сайтов': 'Website improvements',
-  'Яндекс Директ': 'Yandex Direct',
-  'Метрика с целями': 'Goal-based analytics',
-  'Карточки на Картах и 2ГИС': 'Maps and 2GIS listings',
-  'Telegram-боты': 'Telegram bots',
-  'Парсеры': 'Data parsers',
-  'Все цены →': 'Full pricing →',
-  'ПОРТФОЛИО · РЕАЛЬНЫЕ ПРОЕКТЫ': 'PORTFOLIO · LIVE PROJECTS',
-  'От лендингов': 'From landing pages',
-  'до корпоративных систем →': 'to business systems →',
-  'Открыть ↗': 'View ↗',
-  'РЕМОНТ И ОТДЕЛКА': 'RENOVATION',
-  'Корпоративный сайт услуг': 'Service company website',
-  'ПРОМЫШЛЕННОСТЬ': 'INDUSTRY',
-  'Корпоративный B2B-сайт': 'Corporate B2B website',
-  'ЛОГИСТИКА': 'LOGISTICS',
-  'CDEK для бизнеса': 'CDEK for Business',
-  'Многостраничный B2B-сервис': 'Multi-page B2B service',
-  'ТУРИЗМ И ОТДЫХ': 'HOSPITALITY',
-  'Сайт базы отдыха с квизом': 'Resort website with a quiz',
-  'УСЛУГИ ДЛЯ ДОМА · США': 'HOME SERVICES · USA',
-  'Сайт услуг для рынка США': 'Service website for the US market',
-  'ОПТОВЫЕ ПОСТАВКИ': 'WHOLESALE',
-  'Ритуал Опт Сервис': 'Ritual Opt Service',
-  'Корпоративный каталог для B2B': 'B2B corporate catalog',
-  'СТРОИТЕЛЬСТВО': 'CONSTRUCTION',
-  'КрепкийДом': 'KrepkiyDom',
-  'Корпоративный сайт компании': 'Corporate company website',
-  'ПРОИЗВОДСТВО · FMCG': 'MANUFACTURING · FMCG',
-  'Чайтон': 'Chaiton',
-  'Корпоративный сайт производителя': 'Manufacturer website',
-  'НАЛОГОВЫЙ КОНСАЛТИНГ': 'TAX CONSULTING',
-  'Налоги 24/7': 'Taxes 24/7',
-  'Экспертный сайт с базой статей': 'Expert website with a knowledge base',
-  'ДОСТАВКА ПРОДУКТОВ': 'GROCERY DELIVERY',
-  'Домашний Маркет': 'Home Market',
-  'Интернет-магазин с доставкой': 'Online store with delivery',
-  'ИНЖЕНЕРНЫЕ СИСТЕМЫ': 'ENGINEERING SYSTEMS',
-  'Сибирь': 'Sibir',
-  'Каталог продукции с заявками': 'Product catalog with inquiries',
-  'BEAUTY · E-COMMERCE': 'BEAUTY · E-COMMERCE',
-  'Интернет-магазин материалов для ногтей': 'Online store for nail products',
-  'ГРУЗОПЕРЕВОЗКИ': 'FREIGHT TRANSPORT',
-  'Делиан Транс': 'Delian Trans',
-  'Сайт транспортной компании': 'Transport company website',
-  'ИЗДЕЛИЯ ИЗ КАМНЯ': 'STONE PRODUCTS',
-  'Сайт производства с каталогом': 'Manufacturer website with a catalog',
-  'Закрытый проект': 'Private project',
-  'ВНУТРЕННИЙ ПРОДУКТ': 'INTERNAL PRODUCT',
-  'CRM для OptiAi': 'CRM for OptiAi',
-  'Закрытая система без публичной ссылки': 'Private system without a public link',
-  '15 проектов': '15 projects',
-  'в портфолио': 'in the portfolio',
-  'проекты для разных рынков': 'projects across different markets',
-  'Сайты + CRM': 'Websites + CRM',
-  'от презентации до бизнес-системы': 'from marketing sites to business systems',
-  'По всему миру': 'Worldwide',
-  'работа с компаниями удалённо': 'remote collaboration with companies',
-  'ЗАЧЕМ БИЗНЕСУ САЙТ': 'WHY YOUR BUSINESS NEEDS A WEBSITE',
-  'Клиент выбирает того,': 'Customers choose the business',
-  'кого понял за 10 секунд': 'they understand in 10 seconds',
-  'БЕЗ САЙТА': 'WITHOUT A WEBSITE',
-  'Клиент видит только номер и адрес и звонит тому, у кого есть цены и примеры': 'Customers only see a phone number and address, then call the competitor who shows prices and examples',
-  'Некуда вести рекламу, деньги уходят на клики без заявок': 'Ads have nowhere effective to lead, so clicks consume budget without generating inquiries',
-  'Непонятно, откуда приходят клиенты и что работает': 'You cannot see where customers come from or what actually works',
-  'С САЙТОМ': 'WITH A WEBSITE',
-  'Понятное предложение, цены и примеры работ, человек решает сразу': 'A clear offer, pricing and work examples help people decide immediately',
-  'Кнопка связи на каждом экране, заявки сразу в мессенджер': 'A contact button on every screen sends inquiries straight to your messenger',
-  'Яндекс Метрика с целями показывает, сколько заявок дал сайт': 'Goal-based analytics shows exactly how many inquiries the website generates',
-  'КАК РАБОТАЕМ': 'HOW WE WORK',
-  'Четыре шага': 'Four steps',
-  'до запуска': 'to launch',
-  'Обсуждаем задачу': 'Discuss the brief',
-  'Что продаёте, кто ваши клиенты, какие сайты нравятся.': 'What you sell, who your customers are and which websites you like.',
-  'Согласуем цену и срок': 'Agree on price and timing',
-  'До начала фиксируем состав работ, стоимость и дату запуска.': 'Before starting, we confirm the scope, price and launch date.',
-  'Показываю по этапам': 'Review each stage',
-  'Вносим правки по ходу, вы видите результат заранее.': 'We make adjustments along the way, so you see the result before launch.',
-  'Запуск и доступы': 'Launch and handover',
-  'Публикую сайт и передаю все доступы и файлы.': 'I publish the website and hand over every file and access credential.',
-  'Безопасная сделка': 'Secure transaction',
-  'можем провести через Avito': 'available through Avito',
-  '30 дней гарантии': '30-day warranty',
-  'после сдачи сайта': 'after website delivery',
-  '5 правок': '5 revisions',
-  'бесплатно, входят в цену': 'included in the price',
-  'Сайт ваш': 'You own the website',
-  'все доступы и файлы проекта': 'all project files and access credentials',
-  'ВОПРОСЫ': 'FAQ',
-  'Отвечаю': 'Straight',
-  'честно': 'answers',
-  'Сколько стоит сайт?': 'How much does a website cost?',
-  'Сайт-визитка стоит 5 000 ₽ по акции, лендинг от 12 000 ₽, каталог или магазин от 20 000 ₽. Итоговую цену фиксируем до начала работ.': 'A company website is ₽5,000 during the special offer, a landing page starts at ₽12,000, and a catalog or store starts at ₽20,000. The final price is fixed before work begins.',
-  'Почему дешевле студий?': 'Why does it cost less than a large agency?',
-  'Вы работаете напрямую с исполнителем. Без менеджерской цепочки и лишних накладных расходов.': 'You work directly with the person building your website, without a management chain or unnecessary overhead.',
-  'Что нужно от меня?': 'What do you need from me?',
-  'Коротко рассказать о бизнесе, услугах и клиентах. Остальную структуру и материалы подготовим вместе.': 'A short overview of your business, services and customers. We will prepare the structure and remaining content together.',
-  'Можно провести сделку через Avito?': 'Can we handle the transaction through Avito?',
-  'Да. По вашему желанию оформим заказ через Avito, чтобы условия и оплата проходили на привычной площадке.': 'Yes. If you prefer, we can place the order through Avito so the terms and payment stay on a familiar platform.',
-  'Кому будет принадлежать сайт?': 'Who will own the website?',
-  'Вам. После запуска вы получаете файлы и все доступы.': 'You will. After launch, you receive the files and all access credentials.',
-  'СЛЕДУЮЩИЙ ШАГ': 'NEXT STEP',
-  'Обсудим ваш сайт?': 'Let’s discuss your website.',
-  'Консультация бесплатно': 'The consultation is free',
-  'Расскажите о бизнесе — назову цену и срок. Позвоните или напишите в MAX, а если удобнее, оставьте номер, и я перезвоню.': 'Tell me about your business and I will estimate the price and timeline. Call or message me in MAX, or leave your number and I will call you back.',
-  'Оставить заявку': 'Send a request',
-  'Написать в MAX': 'Message in MAX',
-  '· сайты и цифровые системы': '· websites and digital systems',
-  'Наверх': 'Back to top',
-  'Политика конфиденциальности': 'Privacy Policy',
-  'Прайс': 'Pricing',
-  'Узнать цену': 'Get a quote'
-};
+const menu = document.querySelector('.menu');
+const navigation = document.querySelector('#navigation');
+const projects = document.querySelector('.projects');
+const viewButtons = document.querySelectorAll('[data-view]');
+const expand = document.querySelector('.expand');
+const form = document.querySelector('.lead-form');
+const statusLine = form.querySelector('.status');
+const submit = form.querySelector('button[type="submit"]');
+const translations = [...document.querySelectorAll('[data-en], [data-label]')].map(element => ({
+  element,
+  attribute: element.hasAttribute('data-label'),
+  original: element.getAttribute('aria-label') ?? element.textContent
+}));
 
-const englishAttributes = {
-  'Kodvolt Digital — на главную': 'Kodvolt Digital — home',
-  'Разделы': 'Sections',
-  'Преимущества': 'Benefits',
-  'Как к вам обращаться': 'Your name',
-  'Ниши бизнеса': 'Business sectors',
-  'Предыдущие работы': 'Previous projects',
-  'Следующие работы': 'Next projects',
-  'Проекты Kodvolt Digital, листайте вбок': 'Kodvolt Digital projects, scroll horizontally',
-  'Длинное превью сайта pokleika-remont-pro': 'Long preview of the Pokleika Remont Pro website',
-  'Длинное превью сайта РМЗ НИХАРД-СЕРВИС': 'Long preview of the RMZ Nihard-Service website',
-  'Длинное превью сайта CDEK для бизнеса': 'Long preview of the CDEK for Business website',
-  'Длинное превью сайта Фазенда у озера': 'Long preview of the Lakeside Fazenda website',
-  'Превью сайта Renox Painting': 'Preview of the Renox Painting website',
-  'Превью сайта Ритуал Опт Сервис': 'Preview of the Ritual Opt Service website',
-  'Длинное превью сайта КрепкийДом': 'Long preview of the KrepkiyDom website',
-  'Длинное превью сайта Чайтон': 'Long preview of the Chaiton website',
-  'Длинное превью сайта Налоги 24/7': 'Long preview of the Taxes 24/7 website',
-  'Длинное превью сайта Домашний Маркет': 'Long preview of the Home Market website',
-  'Длинное превью сайта Сибирь': 'Long preview of the Sibir website',
-  'Длинное превью интернет-магазина LAC’RE': 'Long preview of the LAC’RE online store',
-  'Длинное превью сайта Делиан Транс': 'Long preview of the Delian Trans website',
-  'Длинное превью сайта Stone Atelier': 'Long preview of the Stone Atelier website',
-  'Схематичное превью закрытой CRM OptiAi': 'Illustrated preview of the private OptiAi CRM',
-  'Ссылки в подвале': 'Footer links',
-  'Быстрые действия': 'Quick actions',
-  'Позвонить': 'Call'
-};
-
-const interfaceMessages = {
-  en: {
-    invalid: 'Please complete the required fields and accept the privacy terms.',
-    unspecified: 'Not specified',
-    sending: 'Sending…',
-    failure: 'Could not send your request',
-    success: 'Your request has been sent. Vladimir will contact you shortly.',
-    fallback: 'You can call or message me in MAX.'
-  },
+const messages = {
   ru: {
-    invalid: 'Проверьте обязательные поля и согласие на обработку данных.',
-    unspecified: 'Не указан',
-    sending: 'Отправляем…',
-    failure: 'Не удалось отправить заявку',
-    success: 'Заявка отправлена. Владимир свяжется с вами в ближайшее время.',
-    fallback: 'Можно позвонить или написать в MAX.'
+    title: document.title,
+    description: document.querySelector('meta[name=description]').content,
+    more: 'Показать все 15 проектов',
+    less: 'Свернуть галерею',
+    sending: 'Отправляем заявку…',
+    success: 'Заявка отправлена. Владимир свяжется с вами.',
+    failure: 'Заявку отправить не удалось. Попробуйте ещё раз, позвоните или напишите в MAX.'
+  },
+  en: {
+    title: 'ARELT — Websites and apps for business',
+    description: 'ARELT web studio. Websites, online stores and CRM systems. Browse our projects and pricing.',
+    more: 'Show all 15 projects',
+    less: 'Show fewer projects',
+    sending: 'Sending your request…',
+    success: 'Request sent. Vladimir will contact you shortly.',
+    failure: 'Could not send your request. Try again, call or message us via MAX.'
   }
 };
 
-const textNodes = new Map();
-const textWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
-  acceptNode(node) {
-    if (!node.nodeValue.trim() || node.parentElement?.closest('script, style')) return NodeFilter.FILTER_REJECT;
-    return NodeFilter.FILTER_ACCEPT;
+let language = 'ru';
+let refreshServices;
+let formState = '';
+function renderStatus(state) {
+  formState = state;
+  statusLine.dataset.state = state;
+  statusLine.textContent = messages[language][state] || '';
+}
+
+function updateGalleryButton() {
+  const expanded = projects.classList.contains('expanded');
+  expand.setAttribute('aria-expanded', String(expanded));
+  expand.querySelector('span').textContent = messages[language][expanded ? 'less' : 'more'];
+}
+
+function setLanguage(value) {
+  language = value === 'en' ? 'en' : 'ru';
+  const english = language === 'en';
+  document.documentElement.lang = language;
+  document.title = messages[language].title;
+  document.querySelector('meta[name=description]').content = messages[language].description;
+  for (const { element, attribute, original } of translations) {
+    if (attribute) element.setAttribute('aria-label', english ? element.dataset.label : original);
+    else element.textContent = english ? element.dataset.en : original;
+  }
+  document.querySelectorAll('[data-page]').forEach(link => {
+    const page = link.dataset.page;
+    link.href = page + (english ? '-en' : '') + (page === 'price' ? '/' : '.html');
+  });
+  document.querySelectorAll('[data-service]').forEach(link => {
+    link.href = (english ? 'services-en/' : 'services/') + link.dataset.service + '/';
+  });
+  document.querySelectorAll('[data-language]').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.language === language));
+  });
+  updateGalleryButton();
+  refreshServices?.();
+  renderStatus(formState);
+  try { localStorage.setItem('arelt-language', language); } catch { /* Storage is optional. */ }
+}
+
+const address = new URL(location.href);
+let initial = address.searchParams.get('lang');
+try {
+  initial ||= localStorage.getItem('arelt-language') || localStorage.getItem('kodvolt-language');
+} catch { /* Use the page language. */ }
+setLanguage(initial);
+if (address.searchParams.has('lang')) {
+  address.searchParams.delete('lang');
+  history.replaceState(null, '', address);
+}
+document.querySelectorAll('[data-language]').forEach(button => {
+  button.addEventListener('click', () => setLanguage(button.dataset.language));
+});
+
+function setMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  navigation.classList.toggle('open', open);
+  if (open) navigation.querySelector('a').focus();
+}
+menu.addEventListener('click', () => setMenu(!navigation.classList.contains('open')));
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && navigation.classList.contains('open')) {
+    setMenu(false);
+    menu.focus();
   }
 });
+document.addEventListener('focusin', event => {
+  if (!event.target.closest('.bar')) setMenu(false);
+});
+window.matchMedia('(max-width: 930px)').addEventListener('change', () => setMenu(false));
 
-while (textWalker.nextNode()) textNodes.set(textWalker.currentNode, textWalker.currentNode.nodeValue);
-
-const translatedAttributes = [];
-document.querySelectorAll('[aria-label], [placeholder], [alt], [title]').forEach((element) => {
-  ['aria-label', 'placeholder', 'alt', 'title'].forEach((attribute) => {
-    if (element.hasAttribute(attribute)) translatedAttributes.push([element, attribute, element.getAttribute(attribute)]);
+viewButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const list = button.dataset.view === 'list';
+    projects.classList.toggle('list', list);
+    expand.hidden = list;
+    viewButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
   });
 });
-
-let currentLanguage = 'en';
-
-function applyLanguage(language) {
-  currentLanguage = language === 'ru' ? 'ru' : 'en';
-  document.documentElement.lang = currentLanguage;
-
-  textNodes.forEach((original, node) => {
-    const key = original.trim();
-    const translated = currentLanguage === 'en' ? (englishText[key] || key) : key;
-    node.nodeValue = key ? original.replace(key, translated) : original;
-  });
-
-  translatedAttributes.forEach(([element, attribute, original]) => {
-    element.setAttribute(attribute, currentLanguage === 'en' ? (englishAttributes[original] || original) : original);
-  });
-
-  document.querySelectorAll('[data-href-en][data-href-ru]').forEach((link) => {
-    link.setAttribute('href', link.dataset[`href${currentLanguage === 'en' ? 'En' : 'Ru'}`]);
-  });
-
-  document.querySelectorAll('[data-language]').forEach((button) => {
-    const active = button.dataset.language === currentLanguage;
-    button.classList.toggle('is-active', active);
-    button.setAttribute('aria-pressed', String(active));
-  });
-
-  const languageControl = document.querySelector('.language-switch');
-  if (languageControl) languageControl.setAttribute('aria-label', currentLanguage === 'en' ? 'Language' : 'Язык');
-
-  document.title = currentLanguage === 'en' ? 'Kodvolt Digital — websites for business' : 'Kodvolt Digital — сайты для бизнеса';
-  document.querySelector('meta[name="description"]')?.setAttribute('content', currentLanguage === 'en'
-    ? 'Kodvolt Digital — turnkey websites and digital systems for business.'
-    : 'Kodvolt Digital — разработка сайтов и цифровых систем для бизнеса под ключ.');
-
-  try { localStorage.setItem('kodvolt-language', currentLanguage); } catch (_) { /* Storage may be disabled. */ }
-}
-
-document.querySelectorAll('[data-language]').forEach((button) => {
-  button.addEventListener('click', () => applyLanguage(button.dataset.language));
+expand.addEventListener('click', () => {
+  const expanded = projects.classList.toggle('expanded');
+  updateGalleryButton();
+  if (expanded) projects.children[3].querySelector('a').focus({ preventScroll: true });
+  else document.querySelector('#works').scrollIntoView();
 });
 
-let savedLanguage = 'en';
-try { savedLanguage = localStorage.getItem('kodvolt-language') || 'en'; } catch (_) { /* Use English by default. */ }
-applyLanguage(savedLanguage);
+const requestedService = address.searchParams.get('service');
+const selectedService = Array.from(form.elements.siteType.options)
+  .find(option => option.dataset.slug === requestedService);
+if (selectedService) selectedService.selected = true;
+refreshServices = createServicePicker(form.elements.siteType);
+if (location.hash === '#mobile-order') document.querySelector('#order').scrollIntoView();
 
-const workTrack = document.querySelector('#work-track');
-const workPrev = document.querySelector('#work-prev');
-const workNext = document.querySelector('#work-next');
-const workProgressBar = document.querySelector('#work-progress-bar');
+// Keep the native select as the form value and as a fallback without JavaScript.
+function createServicePicker(select) {
+  const label = document.getElementById('service-label');
+  const trigger = document.createElement('button');
+  trigger.type = 'button';
+  trigger.className = 'service-trigger';
+  trigger.id = 'service-trigger';
+  trigger.setAttribute('role', 'combobox');
+  trigger.setAttribute('aria-expanded', 'false');
+  trigger.setAttribute('aria-labelledby', label.id);
+  trigger.setAttribute('aria-controls', 'service-options');
+  trigger.innerHTML = '<span></span><span class="service-price"></span>' +
+    '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
 
-const mobileViewport = window.matchMedia('(max-width: 680px)');
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-function setupMobileMotion() {
-  if (!mobileViewport.matches || reducedMotion.matches || !('IntersectionObserver' in window)) return;
-
-  const motionGroups = [
-    '.review-grid',
-    '.package-grid',
-    '.work-track',
-    '.metrics-grid',
-    '.comparison-stack',
-    '.process-grid',
-    '.guarantee-grid',
-    '.faq-list'
-  ];
-  const motionItems = [];
-
-  motionGroups.forEach((selector) => {
-    const group = document.querySelector(selector);
-    if (!group) return;
-
-    [...group.children].forEach((item, index) => {
-      item.classList.add('mobile-motion-item');
-      item.style.setProperty('--motion-delay', `${Math.min(index, 4) * 55}ms`);
-      motionItems.push(item);
-    });
-  });
-
-  document.querySelectorAll('.promo-card, .mobile-lead-form, .final-cta').forEach((item) => {
-    item.classList.add('mobile-motion-item');
-    item.style.setProperty('--motion-delay', '40ms');
-    motionItems.push(item);
-  });
-
-  const motionObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      const item = entry.target;
-      item.classList.add('is-motion-visible');
-      motionObserver.unobserve(item);
-
-      const delay = Number.parseInt(item.style.getPropertyValue('--motion-delay'), 10) || 0;
-      window.setTimeout(() => {
-        item.classList.remove('mobile-motion-item', 'is-motion-visible');
-        item.style.removeProperty('--motion-delay');
-      }, 760 + delay);
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -7% 0px' });
-
-  motionItems.forEach((item) => motionObserver.observe(item));
-}
-
-setupMobileMotion();
-
-function scrollWorks(direction) {
-  if (!workTrack) return;
-  const cards = workTrack.querySelectorAll('.work-card');
-  const distance = cards[1] ? cards[1].offsetLeft - cards[0].offsetLeft : 300;
-  workTrack.scrollBy({ left: distance * direction, behavior: 'smooth' });
-}
-
-function updateWorkProgress() {
-  if (!workTrack || !workProgressBar) return;
-  const max = workTrack.scrollWidth - workTrack.clientWidth;
-  const visibleShare = Math.min(1, workTrack.clientWidth / workTrack.scrollWidth);
-  const position = max > 0 ? workTrack.scrollLeft / max : 0;
-  workProgressBar.style.width = `${visibleShare * 100}%`;
-  workProgressBar.style.transform = `translateX(${position * (1 - visibleShare) / visibleShare * 100}%)`;
-  if (workPrev) workPrev.disabled = workTrack.scrollLeft <= 2;
-  if (workNext) workNext.disabled = workTrack.scrollLeft >= max - 2;
-}
-
-workPrev?.addEventListener('click', () => scrollWorks(-1));
-workNext?.addEventListener('click', () => scrollWorks(1));
-workTrack?.addEventListener('keydown', (event) => {
-  if (event.key === 'ArrowRight') { event.preventDefault(); scrollWorks(1); }
-  if (event.key === 'ArrowLeft') { event.preventDefault(); scrollWorks(-1); }
-});
-workTrack?.addEventListener('scroll', () => requestAnimationFrame(updateWorkProgress), { passive: true });
-window.addEventListener('resize', updateWorkProgress);
-updateWorkProgress();
-
-const workCards = document.querySelectorAll('.work-card');
-if ('IntersectionObserver' in window) {
-  const cardObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => entry.target.classList.toggle('is-visible', entry.isIntersecting));
-  }, { rootMargin: '0px 150px' });
-  workCards.forEach((card) => cardObserver.observe(card));
-} else {
-  workCards.forEach((card) => card.classList.add('is-visible'));
-}
-
-const desktopFab = document.querySelector('#desktop-fab');
-const heroActions = document.querySelector('.hero .button-row');
-const orderSection = document.querySelector('#order');
-let orderIsVisible = false;
-
-function updateDesktopFab() {
-  if (!desktopFab || !heroActions) return;
-  const pastHeroActions = heroActions.getBoundingClientRect().bottom < 0;
-  desktopFab.classList.toggle('is-hidden', !pastHeroActions || orderIsVisible);
-}
-
-if (orderSection && 'IntersectionObserver' in window) {
-  const orderObserver = new IntersectionObserver((entries) => {
-    orderIsVisible = entries[0].isIntersecting;
-    updateDesktopFab();
-  }, { threshold: .15 });
-  orderObserver.observe(orderSection);
-}
-
-window.addEventListener('scroll', updateDesktopFab, { passive: true });
-updateDesktopFab();
-
-document.querySelectorAll('.lead-form').forEach((form) => {
-  form.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    let valid = true;
-
-    form.querySelectorAll('.field').forEach((field) => {
-      const input = field.querySelector('input');
-      const empty = !input.value.trim();
-      field.classList.toggle('invalid', empty);
-      valid = valid && !empty;
-    });
-
-    const consent = form.querySelector('[name="consent"]');
-    if (!consent.checked) {
-      valid = false;
-      consent.focus();
+  const list = document.createElement('div');
+  list.id = 'service-options';
+  list.className = 'service-options';
+  list.hidden = true;
+  list.setAttribute('role', 'listbox');
+  list.setAttribute('aria-labelledby', label.id);
+  const items = [];
+  const groups = new Map();
+  for (const option of select.options) {
+    const group = option.closest('optgroup');
+    if (group && !groups.has(group)) {
+      const section = document.createElement('div');
+      section.setAttribute('role', 'group');
+      const heading = document.createElement('div');
+      heading.className = 'service-category';
+      heading.id = 'service-category-' + groups.size;
+      section.setAttribute('aria-labelledby', heading.id);
+      section.append(heading);
+      groups.set(group, section);
+      list.append(section);
     }
+    const row = document.createElement('div');
+    row.id = 'service-option-' + option.index;
+    row.className = 'service-option';
+    row.setAttribute('role', 'option');
+    row.dataset.index = option.index;
+    row.innerHTML = '<span></span><span class="service-price"></span>' +
+      '<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>';
+    (groups.get(group) || list).append(row);
+    items.push(row);
+  }
+  select.after(trigger);
+  document.body.append(list);
+  label.htmlFor = trigger.id;
+  select.hidden = true;
 
-    const status = form.querySelector('.form-status');
-    if (!valid) {
-      status.textContent = interfaceMessages[currentLanguage].invalid;
-      status.style.color = '#ff9b7d';
+  let current = 0;
+  let prefix = '';
+  let lastKey = 0;
+  function refresh() {
+    for (const [group, section] of groups) {
+      group.label = language === 'en' ? group.dataset.enLabel : group.dataset.ruLabel;
+      section.firstChild.textContent = group.label;
+    }
+    for (const option of select.options) {
+      const row = items[option.index];
+      row.setAttribute('aria-selected', String(option.selected));
+      const amount = language === 'en' ? option.dataset.priceEn : option.dataset.priceRu;
+      row.children[0].textContent = option.text;
+      row.children[1].textContent = amount;
+      if (option.selected) {
+        trigger.children[0].textContent = option.text;
+        trigger.children[1].textContent = amount;
+      }
+    }
+  }
+  function focusRow(index) {
+    items[current].classList.remove('highlight');
+    current = Math.max(0, Math.min(index, items.length - 1));
+    const row = items[current];
+    row.classList.add('highlight');
+    trigger.setAttribute('aria-activedescendant', row.id);
+    const top = row.offsetTop;
+    const bottom = top + row.offsetHeight;
+    if (top < list.scrollTop) list.scrollTop = top - 6;
+    if (bottom > list.scrollTop + list.clientHeight) list.scrollTop = bottom - list.clientHeight + 6;
+  }
+  function close() {
+    list.hidden = true;
+    trigger.setAttribute('aria-expanded', 'false');
+    trigger.removeAttribute('aria-activedescendant');
+    prefix = '';
+    window.removeEventListener('scroll', place);
+    window.removeEventListener('resize', place);
+  }
+  function place() {
+    const box = trigger.getBoundingClientRect();
+    const top = document.querySelector('.nav').getBoundingClientRect().bottom;
+    const below = window.innerHeight - box.bottom - 20;
+    const above = box.top - top - 20;
+    if (box.bottom < top || box.top > window.innerHeight) return close();
+    const up = below < 340 && above > below;
+    list.classList.toggle('above', up);
+    list.style.width = box.width + 'px';
+    list.style.left = box.left + 'px';
+    list.style.maxHeight = Math.min(398, up ? above : below) + 'px';
+    list.style.top = up ? 'auto' : box.bottom + 8 + 'px';
+    list.style.bottom = up ? window.innerHeight - box.top + 8 + 'px' : 'auto';
+  }
+  function open() {
+    trigger.setAttribute('aria-expanded', 'true');
+    list.hidden = false;
+    window.addEventListener('scroll', place, { passive: true });
+    window.addEventListener('resize', place);
+    place();
+    if (list.hidden) return;
+    list.scrollTop = 0;
+    focusRow(select.selectedIndex);
+  }
+  function choose(index) {
+    close();
+    if (index === select.selectedIndex) return;
+    select.selectedIndex = index;
+    select.dispatchEvent(new Event('input', { bubbles: true }));
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+  trigger.addEventListener('click', () => {
+    trigger.focus({ preventScroll: true });
+    if (list.hidden) open();
+    else close();
+  });
+  trigger.addEventListener('keydown', event => {
+    const key = event.key;
+    if (key === 'Tab' || key === 'Escape') {
+      close();
       return;
     }
-
-    const submitButton = form.querySelector('button[type="submit"]');
-    const initialButtonText = submitButton.textContent;
-    const formData = new FormData(form);
-    const siteType = formData.get('site-type') || formData.get('mobile-site-type') || interfaceMessages[currentLanguage].unspecified;
-
-    submitButton.disabled = true;
-    submitButton.textContent = interfaceMessages[currentLanguage].sending;
-    status.textContent = '';
-
-    try {
-      const response = await fetch('/api/lead', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: formData.get('name'),
-          phone: formData.get('phone'),
-          siteType,
-          consent: formData.get('consent') === 'on',
-          website: formData.get('website')
-        })
-      });
-
-      const result = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(currentLanguage === 'en' ? interfaceMessages.en.failure : (result.error || interfaceMessages.ru.failure));
-
-      status.textContent = interfaceMessages[currentLanguage].success;
-      status.style.color = 'var(--success)';
-      form.reset();
-    } catch (error) {
-      status.textContent = `${error.message}. ${interfaceMessages[currentLanguage].fallback}`;
-      status.style.color = '#ff9b7d';
-    } finally {
-      submitButton.disabled = false;
-      submitButton.textContent = initialButtonText;
+    if (event.ctrlKey || event.metaKey) return;
+    if (key === 'Enter' || key === ' ') {
+      event.preventDefault();
+      if (list.hidden) open();
+      else choose(current);
+    } else if (['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(key)) {
+      event.preventDefault();
+      if (list.hidden) open();
+      if (key === 'Home') focusRow(0);
+      else if (key === 'End') focusRow(items.length - 1);
+      else focusRow(current + (key === 'ArrowDown' ? 1 : -1));
+    } else if (key.length === 1 && !event.altKey) {
+      event.preventDefault();
+      if (list.hidden) open();
+      if (event.timeStamp - lastKey > 650) prefix = '';
+      lastKey = event.timeStamp;
+      prefix += key.toLowerCase();
+      const match = Array.from(select.options).find(o => o.text.toLowerCase().startsWith(prefix));
+      if (match) focusRow(match.index);
     }
   });
+  list.addEventListener('mousedown', event => event.preventDefault());
+  list.addEventListener('click', event => {
+    const row = event.target.closest('[role="option"]');
+    if (!row) return;
+    trigger.focus({ preventScroll: true });
+    choose(Number(row.dataset.index));
+  });
+  function dismiss(event) {
+    if (!list.hidden && !list.contains(event.target) && !trigger.contains(event.target)) close();
+  }
+  document.addEventListener('pointerdown', dismiss);
+  document.addEventListener('focusin', dismiss);
+  window.addEventListener('blur', close);
+  window.addEventListener('pageshow', refresh);
+  select.addEventListener('change', refresh);
+  form.addEventListener('reset', () => queueMicrotask(refresh));
+  refresh();
+  return refresh;
+}
+
+// Keep content visible without JavaScript and animate each item only on its first appearance.
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const entrances = new IntersectionObserver(entries => {
+    let delay = 0;
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      entrances.unobserve(target);
+      if (target.closest('.projects.list')) continue;
+      target.style.animationDelay = delay + 'ms';
+      target.classList.add('arrive');
+      delay = Math.min(delay + 55, 165);
+      target.addEventListener('animationend', event => {
+        if (event.target !== target) return;
+        target.classList.remove('arrive');
+        target.style.removeProperty('animation-delay');
+      }, { once: true });
+    }
+  }, { threshold: .04 });
+  document.querySelectorAll('.project, .benefit-grid > div, .split > :first-child, .steps li, .rates a')
+    .forEach(element => entrances.observe(element));
+}
+
+function validate(field, valid) {
+  document.getElementById(field.id + '-error').hidden = valid;
+  field.setAttribute('aria-invalid', String(!valid));
+}
+form.addEventListener('input', event => {
+  if (event.target.hasAttribute('aria-invalid')) validate(event.target, true);
+  if (!submit.disabled) renderStatus('');
+});
+// Validate before Vordo's capture listener as well as the email fallback.
+form.parentElement.addEventListener('submit', event => {
+  if (event.target !== form) return;
+  const { name, phone, consent, website } = form.elements;
+  const number = phone.value.trim();
+  validate(name, name.value.trim().length >= 2);
+  validate(phone, /^\+?[0-9()\s-]{7,24}$/.test(number) && number.replace(/\D/g, '').length >= 7);
+  validate(consent, consent.checked);
+  const error = form.querySelector('[aria-invalid=true]');
+  if (error || submit.disabled || website.value) {
+    event.preventDefault();
+    event.stopPropagation();
+    error?.focus();
+  }
+}, true);
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (submit.disabled || form.dataset.vordoReady) return;
+  const { name, phone, siteType, website } = form.elements;
+  submit.disabled = true;
+  renderStatus('sending');
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        name: name.value.trim(), phone: phone.value.trim(), siteType: siteType.value,
+        consent: consent.checked, website: website.value
+      })
+    });
+    if (!response.ok || !(await response.json()).ok) throw new Error('Lead delivery failed');
+    form.reset();
+    renderStatus('success');
+  } catch {
+    renderStatus('failure');
+  } finally {
+    submit.disabled = false;
+  }
 });
 
-document.querySelectorAll('details').forEach((detail) => {
-  detail.addEventListener('toggle', () => {
-    if (!detail.open) return;
-    document.querySelectorAll('details').forEach((other) => {
-      if (other !== detail) other.open = false;
-    });
-  });
-});
+// A loopback embed belongs only on the local preview. Never load scripts
+// from a public visitor's own computer. A public HTTPS embed can run anywhere.
+const embed = document.getElementById('vordo-embed').content.querySelector('script');
+const source = new URL(embed.src);
+const localVordo = ['localhost', '127.0.0.1', '[::1]'].includes(source.hostname);
+if (localVordo ? location.hostname === source.hostname : source.protocol === 'https:') {
+  const script = document.createElement('script');
+  script.src = source.href;
+  script.dataset.vordo = embed.dataset.vordo;
+  script.defer = true;
+  document.getElementById('vordo-mount').append(script);
+}
