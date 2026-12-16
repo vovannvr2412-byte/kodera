@@ -372,16 +372,3 @@ form.addEventListener('submit', async event => {
     submit.disabled = false;
   }
 });
-
-// A loopback embed belongs only on the local preview. Never load scripts
-// from a public visitor's own computer. A public HTTPS embed can run anywhere.
-const embed = document.getElementById('vordo-embed').content.querySelector('script');
-const source = new URL(embed.src);
-const localVordo = ['localhost', '127.0.0.1', '[::1]'].includes(source.hostname);
-if (localVordo ? location.hostname === source.hostname : source.protocol === 'https:') {
-  const script = document.createElement('script');
-  script.src = source.href;
-  script.dataset.vordo = embed.dataset.vordo;
-  script.defer = true;
-  document.getElementById('vordo-mount').append(script);
-}

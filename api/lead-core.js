@@ -34,16 +34,6 @@ async function processLead(rawBody, options = {}) {
 
   const env = options.env || process.env;
   const send = options.fetch || globalThis.fetch;
-  if (options.deliver) {
-    try {
-      if (await options.deliver({ name, phone, siteType })) {
-        return result(200, { ok: true, delivery: 'vordo' });
-      }
-    } catch {
-      // Preserve the existing email fallback if the temporary tunnel is offline.
-    }
-  }
-
   const apiKey = env.RESEND_API_KEY;
   const toEmail = env.LEAD_TO_EMAIL || 'volodimirnedosekin@yandex.ru';
   const fromEmail = env.LEAD_FROM_EMAIL || 'ARELT <onboarding@resend.dev>';
