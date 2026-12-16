@@ -1,7 +1,9 @@
+const { deliver } = require('../scripts/vordo');
 const { processLead } = require('./lead-core');
 
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
+  res.setHeader('X-Kodvolt-Form', 'vordo-v1');
 
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
@@ -21,6 +23,7 @@ module.exports = async function handler(req, res) {
     }
   }
 
-  const response = await processLead(body);
+  const production = req.headers.host === 'kodvoltdigital.vercel.app';
+  const response = await processLead(body, production ? { deliver } : {});
   return res.status(response.status).json(response.body);
 };

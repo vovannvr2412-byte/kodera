@@ -58,3 +58,46 @@ test('sends a valid lead through Resend and escapes HTML', async () => {
   assert.match(payload.html, /&lt;Vladimir&gt;/);
   assert.doesNotMatch(payload.html, /<Vladimir>/);
 });
+
+const { deliver } = require('../scripts/vordo');
+
+test('accepts a confirmed VORDO submission without sending email', async () => {
+  let payload;
+  const response = await processLead(validLead, {
+    env: { RESEND_API_KEY: 'test-key' },
+    deliver: async data => { payload = data; return true; },
+    fetch: async () => assert.fail('Unexpected email')
+  });
+  assert.equal(response.body.ok, true);
+  assert.equal(response.body.delivery, 'vordo');
+  assert.deepEqual(payload, { name: validLead.name, phone: validLead.phone, siteType: 'Лендинг' });
+});
+
+test('rejects invalid input and traps before contacting VORDO', async () => {
+  let calls = 0;
+  const options = { deliver: async () => { calls++; return true; }, env: {} };
+  for (const change of [{ website: 'bot' }, { consent: false }, { phone: 'not a number' }]) {
+    await processLead({ ...validLead, ...change }, options);
+  }
+  assert.equal(calls, 0);
+});
+
+test('a failed tunnel preserves the existing Resend fallback', async () => {
+  const response = await processLead(validLead, {
+    env: { RESEND_API_KEY: 'test-key' },
+    deliver: async () => { throw new Error('offline'); },
+    fetch: async url => ({ ok: url === 'https://api.resend.com/emails' })
+  });
+  assert.deepEqual(response, { status: 200, body: { ok: true } });
+  assert.equal((await processLead(validLead, { env: {}, deliver: async () => false })).status, 503);
+});
+
+test('a different server cannot read the contact or fake a delivery receipt', async () => {
+  const ok = await deliver(validLead, async (url, options) => {
+    assert.equal(options.body.length, 512);
+    assert.equal(options.body.includes(Buffer.from(validLead.phone)), false);
+    assert.equal(options.redirect, 'error');
+    return Response.json({ accepted: true, nonce: 'unrelated' });
+  });
+  assert.equal(ok, false);
+});
