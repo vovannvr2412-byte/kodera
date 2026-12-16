@@ -17,7 +17,7 @@
   <link rel="preload" href="assets/fonts/Manrope-Variable.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=arelt-10">
   <script defer src="cursor.js?v=2"></script>
-  <script defer src="script.js?v=arelt-7"></script>
+  <script defer src="script.js?v=arelt-8"></script>
   <script defer src="sculpture.js?v=3"></script>
 </head>
 <body id="top">
@@ -457,7 +457,7 @@
           <a class="link" href="https://max.ru/u/f9LHodD0cOKxoexC4Zn_zN4U-6ZvrE-Anx_vbmz01BCFzFjAOG4cpXExN9I" target="_blank" rel="noopener"><span data-en="Message via MAX">Написать в MAX</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="lead-panel">
-        <form class="lead-form" id="hero-order" method="post" novalidate>
+        <form class="lead-form" id="hero-order" action="/api/lead" method="post" novalidate>
           <label for="service" id="service-label" data-en="Which service do you need?">Какая услуга нужна?</label>
           <select name="siteType" id="service">
             <option value="Не знаю" data-en="Help me choose" data-price-ru="Бесплатно" data-price-en="Free">Нужна консультация</option>
@@ -498,10 +498,68 @@
             <label for="consent"><span data-en="I agree to the">Даю согласие на</span> <a data-page="consent" href="consent.html" target="_blank" rel="noopener" data-en="processing of my personal data">обработку персональных данных</a> <span data-en="and have read the">и ознакомлен с</span> <a data-page="privacy" href="privacy.html" target="_blank" rel="noopener" data-en="privacy policy">политикой конфиденциальности</a>.</label>
           </div>
           <small id="consent-error" data-en="Consent is required to send the request." hidden>Для отправки заявки нужно ваше согласие.</small>
-          <button type="submit" class="btn primary" disabled><span data-en="Request a call">Заказать звонок</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button type="submit" class="btn primary"><span data-en="Request a call">Заказать звонок</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
           <p class="status" role="status"></p>
         </form>
-        <script src="https://d30221f3982d5a.app.lhr.life/vordo-forms.js" data-vordo="ef2a28008690ea9562f0c78e0df3ee3f28df" defer crossorigin="anonymous" integrity="sha384-2zsaum9bsJNx5TMFH5a664R7w47oaz3SOBvUDa6ew8e2SFhOEvRAiZaQjfh3oGSb"></script>
+        <script data-src="https://07cf0088c49ae5.app.lhr.life/vordo-forms.js" data-vordo="ef2a28008690ea9562f0c78e0df3ee3f28df" data-selector="%23hero-order" data-hash="sha384-2zsaum9bsJNx5TMFH5a664R7w47oaz3SOBvUDa6ew8e2SFhOEvRAiZaQjfh3oGSb">
+(function(s){
+  const form=document.querySelectorAll(decodeURIComponent(s.dataset.selector));
+  if(form.length!==1 || !(form[0] instanceof HTMLFormElement)){
+    s.before(document.createTextNode("Проверьте селектор формы в VORDO."));
+    return;
+  }
+  const f=form[0];
+  if(f.dataset.vordoLoading || f.dataset.vordoReady) return;
+  f.dataset.vordoLoading="true";
+  const hint=document.createElement("div"), lib=document.createElement("script");
+  hint.setAttribute("role","status");
+  hint.hidden=true;
+  f.after(hint);
+  let pending=false, timer, failed=false;
+  function show(text){
+    pending=false;
+    clearTimeout(timer);
+    hint.textContent=text;
+    hint.hidden=!text;
+  }
+  function cancel(){ if(pending) show(""); }
+  function fail(){
+    failed=true;
+    show("Заявка не отправлена. Проверьте соединение и обновите страницу.");
+  }
+  function wait(e){
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if(failed) return fail();
+    if(pending || !HTMLFormElement.prototype.reportValidity.call(f)) return;
+    show("Подключаемся к форме…");
+    pending=true;
+    timer=setTimeout(()=>show("Заявка не отправлена. Попробуйте ещё раз."),30000);
+  }
+  f.addEventListener("submit",wait,true);
+  f.addEventListener("input",cancel,true);
+  f.addEventListener("change",cancel,true);
+  f.addEventListener("reset",cancel,true);
+  const ready=new MutationObserver(()=>{
+    if(f.dataset.vordoReady!=="true") return;
+    ready.disconnect();
+    clearTimeout(timer);
+    f.removeEventListener("submit",wait,true);
+    f.removeEventListener("input",cancel,true);
+    f.removeEventListener("change",cancel,true);
+    f.removeEventListener("reset",cancel,true);
+    delete f.dataset.vordoLoading;
+    hint.remove();
+    if(pending && f.isConnected) HTMLFormElement.prototype.requestSubmit.call(f);
+  });
+  ready.observe(f,{attributes:true,attributeFilter:["data-vordo-ready"]});
+  lib.src=s.dataset.src;
+  lib.dataset.vordo=s.dataset.vordo;
+  if(s.dataset.hash){lib.integrity=s.dataset.hash;lib.crossOrigin="anonymous";}
+  lib.onerror=fail;
+  s.after(lib);
+})(document.currentScript);
+</script>
         </div>
       </div>
     </section>

@@ -18,16 +18,18 @@ const messages = {
     description: document.querySelector('meta[name=description]').content,
     more: 'Показать все 15 проектов',
     less: 'Свернуть галерею',
-    sending: 'Подключаемся к форме. Не закрывайте страницу…',
-    failure: 'Не удалось подключиться. Заявка не отправлена. Попробуйте ещё раз или свяжитесь с нами по телефону.'
+    sending: 'Отправляем заявку…',
+    success: 'Заявка отправлена. Владимир свяжется с вами.',
+    failure: 'Заявку отправить не удалось. Попробуйте ещё раз, позвоните или напишите в MAX.'
   },
   en: {
     title: 'ARELT — Websites and apps for business',
     description: 'ARELT web studio. Websites, online stores and CRM systems. Browse our projects and pricing.',
     more: 'Show all 15 projects',
     less: 'Show fewer projects',
-    sending: 'Connecting. Please keep this page open…',
-    failure: 'Unable to connect. Your request was not sent. Please try again or call us.'
+    sending: 'Sending your request…',
+    success: 'Request sent. Vladimir will contact you shortly.',
+    failure: 'Could not send your request. Try again, call or message us via MAX.'
   }
 };
 
@@ -330,52 +332,43 @@ form.addEventListener('input', event => {
   if (event.target.hasAttribute('aria-invalid')) validate(event.target, true);
   if (!submit.disabled) renderStatus('');
 });
-// The standard embed owns delivery. Keep one submit intent while it initializes.
-function waitForVordo() {
-  submit.disabled = true;
-  renderStatus('sending');
-  const observer = new MutationObserver(() => {
-    if (form.dataset.vordoReady !== 'true') return;
-    finish();
-    form.requestSubmit(submit);
-  });
-  const timer = setTimeout(() => finish('failure'), 30000);
-  function edited() { finish(); }
-  function finish(state = '') {
-    observer.disconnect();
-    clearTimeout(timer);
-    form.removeEventListener('input', edited);
-    form.removeEventListener('change', edited);
-    submit.disabled = false;
-    renderStatus(state);
-  }
-  observer.observe(form, { attributes: true, attributeFilter: ['data-vordo-ready'] });
-  form.addEventListener('input', edited);
-  form.addEventListener('change', edited);
-}
-
-// Validate before the embed captures the event. Never fall through to a native POST.
+// Validate before any submit handler.
 form.parentElement.addEventListener('submit', event => {
   if (event.target !== form) return;
-  event.preventDefault();
-  if (submit.disabled) {
-    event.stopPropagation();
-    return;
-  }
   const { name, phone, consent, website } = form.elements;
   const number = phone.value.trim();
   validate(name, name.value.trim().length >= 2);
-  validate(phone, /^\+?[0-9()\s-]{7,24}$/.test(number) && /^\d{7,15}$/.test(number.replace(/\D/g, '')));
+  validate(phone, /^\+?[0-9()\s-]{7,24}$/.test(number) && number.replace(/\D/g, '').length >= 7);
   validate(consent, consent.checked);
   const error = form.querySelector('[aria-invalid=true]');
-  if (error || website.value) {
+  if (error || submit.disabled || website.value) {
+    event.preventDefault();
     event.stopPropagation();
     error?.focus();
-    return;
-  }
-  if (form.dataset.vordoReady !== 'true') {
-    event.stopPropagation();
-    waitForVordo();
   }
 }, true);
-submit.disabled = false;
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (submit.disabled) return;
+  const { name, phone, siteType, website } = form.elements;
+  submit.disabled = true;
+  renderStatus('sending');
+  try {
+    const response = await fetch(form.action, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        name: name.value.trim(), phone: phone.value.trim(), siteType: siteType.value,
+        consent: consent.checked, website: website.value
+      })
+    });
+    if (!response.ok || !(await response.json()).ok) throw new Error('Lead delivery failed');
+    form.reset();
+    renderStatus('success');
+  } catch {
+    renderStatus('failure');
+  } finally {
+    submit.disabled = false;
+  }
+});
